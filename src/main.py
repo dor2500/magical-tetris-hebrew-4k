@@ -87,9 +87,9 @@ def build_4k_bezel_surface() -> pygame.Surface:
     draw.text((rx + rw - 20, 505), rtl("מקשי המשחק"), font=f_head, fill=(255, 214, 51), anchor="rm")
     controls = [
         ("חצים / WASD", "תנועה וכיוון"),
-        ("Z / J", "כפתור A (סיבוב / אישור)"),
-        ("X / K", "כפתור B (סיבוב / ביטול)"),
-        ("Enter", "התחלה (Start)"),
+        ("Z / Space / J", "כפתור A (אישור / סיבוב)"),
+        ("X / K / Backspace", "כפתור B (ביטול / סיבוב)"),
+        ("Enter", "התחלה / השהיה (Start)"),
         ("Shift", "בחירה (Select)"),
         ("בקר משחק", "תמיכה מלאה בשלט USB"),
     ]
@@ -219,10 +219,20 @@ def main():
         pygame.K_DOWN: "down", pygame.K_s: "down",
         pygame.K_LEFT: "left", pygame.K_a: "left",
         pygame.K_RIGHT: "right", pygame.K_d: "right",
-        pygame.K_z: "a", pygame.K_j: "a",
+        pygame.K_z: "a", pygame.K_j: "a", pygame.K_SPACE: "a",
         pygame.K_x: "b", pygame.K_k: "b", pygame.K_BACKSPACE: "b",
-        pygame.K_RETURN: "start", pygame.K_SPACE: "start",
+        pygame.K_RETURN: "start",
         pygame.K_RSHIFT: "select", pygame.K_LSHIFT: "select",
+    }
+    SCAN_MAP = {
+        pygame.KSCAN_UP: "up", pygame.KSCAN_W: "up",
+        pygame.KSCAN_DOWN: "down", pygame.KSCAN_S: "down",
+        pygame.KSCAN_LEFT: "left", pygame.KSCAN_A: "left",
+        pygame.KSCAN_RIGHT: "right", pygame.KSCAN_D: "right",
+        pygame.KSCAN_Z: "a", pygame.KSCAN_J: "a", pygame.KSCAN_SPACE: "a",
+        pygame.KSCAN_X: "b", pygame.KSCAN_K: "b", pygame.KSCAN_BACKSPACE: "b",
+        pygame.KSCAN_RETURN: "start",
+        pygame.KSCAN_RSHIFT: "select", pygame.KSCAN_LSHIFT: "select",
     }
 
     filter_mode = 0
@@ -258,11 +268,13 @@ def main():
                     muted = not muted
                     if audio_dev:
                         audio_dev.pause(1 if muted else 0)
-                elif ev.key in KEY_MAP:
-                    pyboy.button_press(KEY_MAP[ev.key])
+                elif ev.key in KEY_MAP or ev.scancode in SCAN_MAP:
+                    btn = KEY_MAP.get(ev.key) or SCAN_MAP.get(ev.scancode)
+                    pyboy.button_press(btn)
             elif ev.type == pygame.KEYUP:
-                if ev.key in KEY_MAP:
-                    pyboy.button_release(KEY_MAP[ev.key])
+                if ev.key in KEY_MAP or ev.scancode in SCAN_MAP:
+                    btn = KEY_MAP.get(ev.key) or SCAN_MAP.get(ev.scancode)
+                    pyboy.button_release(btn)
 
         # Gamepad support
         for js in joysticks:
