@@ -1,0 +1,6316 @@
+{
+  "bank20_ui": [
+    {
+      "offset": "0x0820E3",
+      "addr": 532707,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x0820EB",
+      "addr": 532715,
+      "len": 3,
+      "en": "SEC"
+    },
+    {
+      "offset": "0x0820F2",
+      "addr": 532722,
+      "len": 7,
+      "en": "COUNTER"
+    },
+    {
+      "offset": "0x082105",
+      "addr": 532741,
+      "len": 9,
+      "en": "ALL CLEAR"
+    },
+    {
+      "offset": "0x082112",
+      "addr": 532754,
+      "len": 9,
+      "en": "SUB TOTAL"
+    },
+    {
+      "offset": "0x08211F",
+      "addr": 532767,
+      "len": 9,
+      "en": "MAX COMBO"
+    },
+    {
+      "offset": "0x08212C",
+      "addr": 532780,
+      "len": 5,
+      "en": "TIMES"
+    },
+    {
+      "offset": "0x08213A",
+      "addr": 532794,
+      "len": 7,
+      "en": "pqrstuv"
+    },
+    {
+      "offset": "0x082145",
+      "addr": 532805,
+      "len": 8,
+      "en": "wxyz{|}~"
+    },
+    {
+      "offset": "0x082151",
+      "addr": 532817,
+      "len": 6,
+      "en": "DELETE"
+    },
+    {
+      "offset": "0x08215B",
+      "addr": 532827,
+      "len": 3,
+      "en": "YES"
+    },
+    {
+      "offset": "0x082162",
+      "addr": 532834,
+      "len": 2,
+      "en": "NO"
+    },
+    {
+      "offset": "0x0821D6",
+      "addr": 532950,
+      "len": 3,
+      "en": "FGH"
+    },
+    {
+      "offset": "0x0821DD",
+      "addr": 532957,
+      "len": 3,
+      "en": "VWX"
+    },
+    {
+      "offset": "0x082272",
+      "addr": 533106,
+      "len": 3,
+      "en": "CDE"
+    },
+    {
+      "offset": "0x082279",
+      "addr": 533113,
+      "len": 3,
+      "en": "STU"
+    },
+    {
+      "offset": "0x0822B9",
+      "addr": 533177,
+      "len": 15,
+      "en": "STANDARD TETRIS"
+    },
+    {
+      "offset": "0x0822CC",
+      "addr": 533196,
+      "len": 15,
+      "en": "UPDOWN   TETRIS"
+    },
+    {
+      "offset": "0x0822DF",
+      "addr": 533215,
+      "len": 15,
+      "en": "MAGICAL  TETRIS"
+    },
+    {
+      "offset": "0x082375",
+      "addr": 533365,
+      "len": 10,
+      "en": "@ABCDEBC@A"
+    },
+    {
+      "offset": "0x0823B3",
+      "addr": 533427,
+      "len": 3,
+      "en": " kf"
+    },
+    {
+      "offset": "0x0823BD",
+      "addr": 533437,
+      "len": 2,
+      "en": "et"
+    },
+    {
+      "offset": "0x0823CE",
+      "addr": 533454,
+      "len": 14,
+      "en": "UPDOWN  TETRIS"
+    },
+    {
+      "offset": "0x0823E0",
+      "addr": 533472,
+      "len": 14,
+      "en": "MAGICAL TETRIS"
+    },
+    {
+      "offset": "0x0823F2",
+      "addr": 533490,
+      "len": 14,
+      "en": "HARMONY TETRIS"
+    },
+    {
+      "offset": "0x082404",
+      "addr": 533508,
+      "len": 15,
+      "en": "SIGNAL   TETRIS"
+    },
+    {
+      "offset": "0x082417",
+      "addr": 533527,
+      "len": 15,
+      "en": "TOWERING TETRIS"
+    },
+    {
+      "offset": "0x08242A",
+      "addr": 533546,
+      "len": 14,
+      "en": ")*+,-./@ABCDEF"
+    },
+    {
+      "offset": "0x08243C",
+      "addr": 533564,
+      "len": 14,
+      "en": "9:;<=>?PQRSTUV"
+    },
+    {
+      "offset": "0x08244E",
+      "addr": 533582,
+      "len": 15,
+      "en": "TARGET   TETRIS"
+    },
+    {
+      "offset": "0x0825F9",
+      "addr": 534009,
+      "len": 15,
+      "en": "STANDARD TETRIS"
+    },
+    {
+      "offset": "0x082612",
+      "addr": 534034,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x082629",
+      "addr": 534057,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x082640",
+      "addr": 534080,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x082651",
+      "addr": 534097,
+      "len": 13,
+      "en": "UPDOWN TETRIS"
+    },
+    {
+      "offset": "0x082668",
+      "addr": 534120,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x082679",
+      "addr": 534137,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x082688",
+      "addr": 534152,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x082699",
+      "addr": 534169,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x0826A8",
+      "addr": 534184,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x0826B9",
+      "addr": 534201,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x0826C2",
+      "addr": 534210,
+      "len": 14,
+      "en": "MAGICAL TETRIS"
+    },
+    {
+      "offset": "0x0826DA",
+      "addr": 534234,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x0826EB",
+      "addr": 534251,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x0826FA",
+      "addr": 534266,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x08270B",
+      "addr": 534283,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x08271A",
+      "addr": 534298,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x08272B",
+      "addr": 534315,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x082734",
+      "addr": 534324,
+      "len": 14,
+      "en": "HARMONY TETRIS"
+    },
+    {
+      "offset": "0x08274C",
+      "addr": 534348,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x08275D",
+      "addr": 534365,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x08276B",
+      "addr": 534379,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x08277C",
+      "addr": 534396,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x08278A",
+      "addr": 534410,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x08279B",
+      "addr": 534427,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x0827A3",
+      "addr": 534435,
+      "len": 13,
+      "en": "SIGNAL TETRIS"
+    },
+    {
+      "offset": "0x0827BA",
+      "addr": 534458,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x0827D1",
+      "addr": 534481,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x0827E8",
+      "addr": 534504,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x0827F9",
+      "addr": 534521,
+      "len": 15,
+      "en": "TOWERING TETRIS"
+    },
+    {
+      "offset": "0x082812",
+      "addr": 534546,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x082829",
+      "addr": 534569,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x082840",
+      "addr": 534592,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x082851",
+      "addr": 534609,
+      "len": 13,
+      "en": "TARGET TETRIS"
+    },
+    {
+      "offset": "0x082868",
+      "addr": 534632,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x082877",
+      "addr": 534647,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x082886",
+      "addr": 534662,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x08288F",
+      "addr": 534671,
+      "len": 5,
+      "en": "SCORE"
+    },
+    {
+      "offset": "0x08289D",
+      "addr": 534685,
+      "len": 5,
+      "en": "LINES"
+    },
+    {
+      "offset": "0x0828AB",
+      "addr": 534699,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x0828B8",
+      "addr": 534712,
+      "len": 5,
+      "en": "SCORE"
+    },
+    {
+      "offset": "0x0828C6",
+      "addr": 534726,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x0828CF",
+      "addr": 534735,
+      "len": 5,
+      "en": "SCORE"
+    },
+    {
+      "offset": "0x0828DD",
+      "addr": 534749,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x0828EA",
+      "addr": 534762,
+      "len": 5,
+      "en": "SCORE"
+    },
+    {
+      "offset": "0x0828F8",
+      "addr": 534776,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x082925",
+      "addr": 534821,
+      "len": 11,
+      "en": ")*+,-./@ABG"
+    },
+    {
+      "offset": "0x082939",
+      "addr": 534841,
+      "len": 11,
+      "en": "9:;<=>?PQRW"
+    },
+    {
+      "offset": "0x08294D",
+      "addr": 534861,
+      "len": 15,
+      "en": "STANDARD TETRIS"
+    },
+    {
+      "offset": "0x082960",
+      "addr": 534880,
+      "len": 15,
+      "en": "UPDOWN   TETRIS"
+    },
+    {
+      "offset": "0x082973",
+      "addr": 534899,
+      "len": 15,
+      "en": "MAGICAL  TETRIS"
+    },
+    {
+      "offset": "0x082986",
+      "addr": 534918,
+      "len": 15,
+      "en": "HARMONY  TETRIS"
+    },
+    {
+      "offset": "0x0829BA",
+      "addr": 534970,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x0829D9",
+      "addr": 535001,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x0829E3",
+      "addr": 535011,
+      "len": 4,
+      "en": " YES"
+    },
+    {
+      "offset": "0x0829E8",
+      "addr": 535016,
+      "len": 2,
+      "en": "NO"
+    },
+    {
+      "offset": "0x082A18",
+      "addr": 535064,
+      "len": 18,
+      "en": " SAVE AND CONTINUE"
+    },
+    {
+      "offset": "0x082A2E",
+      "addr": 535086,
+      "len": 14,
+      "en": " SAVE AND QUIT"
+    },
+    {
+      "offset": "0x082A40",
+      "addr": 535104,
+      "len": 5,
+      "en": " BACK"
+    },
+    {
+      "offset": "0x082A49",
+      "addr": 535113,
+      "len": 18,
+      "en": " SAVE AND CONTINUE"
+    },
+    {
+      "offset": "0x082A5F",
+      "addr": 535135,
+      "len": 14,
+      "en": " SAVE AND QUIT"
+    },
+    {
+      "offset": "0x082A71",
+      "addr": 535153,
+      "len": 5,
+      "en": " BACK"
+    },
+    {
+      "offset": "0x082A7A",
+      "addr": 535162,
+      "len": 8,
+      "en": "CONTINUE"
+    },
+    {
+      "offset": "0x082A86",
+      "addr": 535174,
+      "len": 8,
+      "en": "NEW GAME"
+    },
+    {
+      "offset": "0x082A92",
+      "addr": 535186,
+      "len": 4,
+      "en": "BACK"
+    },
+    {
+      "offset": "0x082A9A",
+      "addr": 535194,
+      "len": 13,
+      "en": "PREVIOUS DATA"
+    },
+    {
+      "offset": "0x082AAB",
+      "addr": 535211,
+      "len": 16,
+      "en": "WILL BE DELETED."
+    },
+    {
+      "offset": "0x082ABF",
+      "addr": 535231,
+      "len": 9,
+      "en": "CONTINUE?"
+    },
+    {
+      "offset": "0x082ACC",
+      "addr": 535244,
+      "len": 3,
+      "en": "YES"
+    },
+    {
+      "offset": "0x082AD3",
+      "addr": 535251,
+      "len": 2,
+      "en": "NO"
+    },
+    {
+      "offset": "0x082ADA",
+      "addr": 535258,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x082AE4",
+      "addr": 535268,
+      "len": 4,
+      "en": " YES"
+    },
+    {
+      "offset": "0x082AE9",
+      "addr": 535273,
+      "len": 2,
+      "en": "NO"
+    },
+    {
+      "offset": "0x082AEF",
+      "addr": 535279,
+      "len": 15,
+      "en": "VER.12/07/15:52"
+    },
+    {
+      "offset": "0x082B02",
+      "addr": 535298,
+      "len": 11,
+      "en": ")*+,-./@ABG"
+    },
+    {
+      "offset": "0x082B16",
+      "addr": 535318,
+      "len": 11,
+      "en": "9:;<=>?PQRW"
+    },
+    {
+      "offset": "0x082BEE",
+      "addr": 535534,
+      "len": 15,
+      "en": "SIGNAL   TETRIS"
+    },
+    {
+      "offset": "0x082C01",
+      "addr": 535553,
+      "len": 15,
+      "en": "TOWERING TETRIS"
+    },
+    {
+      "offset": "0x082C14",
+      "addr": 535572,
+      "len": 15,
+      "en": "TARGET   TETRIS"
+    },
+    {
+      "offset": "0x082C2C",
+      "addr": 535596,
+      "len": 13,
+      "en": "PLEASE CHOOSE"
+    },
+    {
+      "offset": "0x082C3D",
+      "addr": 535613,
+      "len": 15,
+      "en": "YOUR  LANGUAGE!"
+    },
+    {
+      "offset": "0x082C50",
+      "addr": 535632,
+      "len": 7,
+      "en": "ENGLISH"
+    },
+    {
+      "offset": "0x082C5B",
+      "addr": 535643,
+      "len": 6,
+      "en": "FRENCH"
+    },
+    {
+      "offset": "0x082C65",
+      "addr": 535653,
+      "len": 6,
+      "en": "GERMAN"
+    },
+    {
+      "offset": "0x082C6F",
+      "addr": 535663,
+      "len": 7,
+      "en": "ITALIAN"
+    },
+    {
+      "offset": "0x082C7A",
+      "addr": 535674,
+      "len": 7,
+      "en": "SPANISH"
+    },
+    {
+      "offset": "0x082C85",
+      "addr": 535685,
+      "len": 5,
+      "en": "DUTCH"
+    },
+    {
+      "offset": "0x082C8E",
+      "addr": 535694,
+      "len": 7,
+      "en": "SWEDISH"
+    }
+  ],
+  "bank12_hud": [
+    {
+      "offset": "0x04A9F8",
+      "addr": 305656,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AA0F",
+      "addr": 305679,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AA26",
+      "addr": 305702,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AA3B",
+      "addr": 305723,
+      "len": 2,
+      "en": "by"
+    },
+    {
+      "offset": "0x04AA4B",
+      "addr": 305739,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AA5C",
+      "addr": 305756,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AA6B",
+      "addr": 305771,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AA7C",
+      "addr": 305788,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AA8B",
+      "addr": 305803,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AA9C",
+      "addr": 305820,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AAB7",
+      "addr": 305847,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AAC8",
+      "addr": 305864,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AAD7",
+      "addr": 305879,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AAE8",
+      "addr": 305896,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AAF7",
+      "addr": 305911,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AB08",
+      "addr": 305928,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AB13",
+      "addr": 305939,
+      "len": 2,
+      "en": "nf"
+    },
+    {
+      "offset": "0x04AB24",
+      "addr": 305956,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AB35",
+      "addr": 305973,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x04AB43",
+      "addr": 305987,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AB54",
+      "addr": 306004,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x04AB62",
+      "addr": 306018,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AB73",
+      "addr": 306035,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x04AB7D",
+      "addr": 306045,
+      "len": 2,
+      "en": "et"
+    },
+    {
+      "offset": "0x04AB8D",
+      "addr": 306061,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04ABA4",
+      "addr": 306084,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04ABBB",
+      "addr": 306107,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04ABCF",
+      "addr": 306127,
+      "len": 2,
+      "en": "sy"
+    },
+    {
+      "offset": "0x04ABE0",
+      "addr": 306144,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04ABF7",
+      "addr": 306167,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AC0E",
+      "addr": 306190,
+      "len": 13,
+      "en": "SCORE       0"
+    },
+    {
+      "offset": "0x04AC32",
+      "addr": 306226,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AC41",
+      "addr": 306241,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AC50",
+      "addr": 306256,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AC59",
+      "addr": 306265,
+      "len": 5,
+      "en": "SCORE"
+    },
+    {
+      "offset": "0x04AC67",
+      "addr": 306279,
+      "len": 5,
+      "en": "LINES"
+    },
+    {
+      "offset": "0x04AC75",
+      "addr": 306293,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x04AC82",
+      "addr": 306306,
+      "len": 5,
+      "en": "SCORE"
+    },
+    {
+      "offset": "0x04AC90",
+      "addr": 306320,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04AC99",
+      "addr": 306329,
+      "len": 5,
+      "en": "SCORE"
+    },
+    {
+      "offset": "0x04ACA7",
+      "addr": 306343,
+      "len": 4,
+      "en": "TIME"
+    },
+    {
+      "offset": "0x04ACB4",
+      "addr": 306356,
+      "len": 5,
+      "en": "SCORE"
+    },
+    {
+      "offset": "0x04ACC2",
+      "addr": 306370,
+      "len": 5,
+      "en": "STAGE"
+    },
+    {
+      "offset": "0x04ACEF",
+      "addr": 306415,
+      "len": 12,
+      "en": "&'()@ABC./FG"
+    },
+    {
+      "offset": "0x04ACFF",
+      "addr": 306431,
+      "len": 12,
+      "en": "6789PQRS>?VW"
+    },
+    {
+      "offset": "0x04AD25",
+      "addr": 306469,
+      "len": 4,
+      "en": "by  "
+    },
+    {
+      "offset": "0x04AD44",
+      "addr": 306500,
+      "len": 2,
+      "en": "nf"
+    },
+    {
+      "offset": "0x04AD74",
+      "addr": 306548,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x04AD93",
+      "addr": 306579,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x04AD9D",
+      "addr": 306589,
+      "len": 4,
+      "en": " YES"
+    },
+    {
+      "offset": "0x04ADA2",
+      "addr": 306594,
+      "len": 2,
+      "en": "NO"
+    },
+    {
+      "offset": "0x04AE5A",
+      "addr": 306778,
+      "len": 3,
+      "en": "YES"
+    },
+    {
+      "offset": "0x04AE61",
+      "addr": 306785,
+      "len": 2,
+      "en": "NO"
+    },
+    {
+      "offset": "0x04AE68",
+      "addr": 306792,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x04AE72",
+      "addr": 306802,
+      "len": 4,
+      "en": " YES"
+    }
+  ],
+  "bank28_letters": [
+    {
+      "offset": "0x0A0B04",
+      "addr": 658180,
+      "len": 16,
+      "en": "This year I have"
+    },
+    {
+      "offset": "0x0A0B15",
+      "addr": 658197,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0A0B1E",
+      "addr": 658206,
+      "len": 4,
+      "en": ". If"
+    },
+    {
+      "offset": "0x0A0B24",
+      "addr": 658212,
+      "len": 12,
+      "en": "you want it,"
+    },
+    {
+      "offset": "0x0A0B31",
+      "addr": 658225,
+      "len": 11,
+      "en": "please come"
+    },
+    {
+      "offset": "0x0A0B3E",
+      "addr": 658238,
+      "len": 13,
+      "en": "challenge me."
+    },
+    {
+      "offset": "0x0A0B4C",
+      "addr": 658252,
+      "len": 17,
+      "en": "Sincerely, Mickey"
+    },
+    {
+      "offset": "0x0A0B64",
+      "addr": 658276,
+      "len": 18,
+      "en": "I am at the Tetris"
+    },
+    {
+      "offset": "0x0A0B77",
+      "addr": 658295,
+      "len": 11,
+      "en": "Coin Rally."
+    },
+    {
+      "offset": "0x0A0B84",
+      "addr": 658308,
+      "len": 16,
+      "en": "This year I have"
+    },
+    {
+      "offset": "0x0A0B95",
+      "addr": 658325,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0A0B9E",
+      "addr": 658334,
+      "len": 8,
+      "en": ". If you"
+    },
+    {
+      "offset": "0x0A0BA8",
+      "addr": 658344,
+      "len": 14,
+      "en": "want to win it"
+    },
+    {
+      "offset": "0x0A0BB7",
+      "addr": 658359,
+      "len": 15,
+      "en": "from me, I look"
+    },
+    {
+      "offset": "0x0A0BC8",
+      "addr": 658376,
+      "len": 16,
+      "en": "forward to your "
+    },
+    {
+      "offset": "0x0A0BD9",
+      "addr": 658393,
+      "len": 10,
+      "en": "challenge."
+    },
+    {
+      "offset": "0x0A0BE5",
+      "addr": 658405,
+      "len": 17,
+      "en": "Sincerely, Minnie"
+    },
+    {
+      "offset": "0x0A0BFD",
+      "addr": 658429,
+      "len": 18,
+      "en": "I am at the Tetris"
+    },
+    {
+      "offset": "0x0A0C10",
+      "addr": 658448,
+      "len": 11,
+      "en": "Coin Rally."
+    },
+    {
+      "offset": "0x0A0C1D",
+      "addr": 658461,
+      "len": 16,
+      "en": "This year I have"
+    },
+    {
+      "offset": "0x0A0C2E",
+      "addr": 658478,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0A0C3A",
+      "addr": 658490,
+      "len": 9,
+      "en": "I welcome"
+    },
+    {
+      "offset": "0x0A0C44",
+      "addr": 658500,
+      "len": 14,
+      "en": "all challenges"
+    },
+    {
+      "offset": "0x0A0C54",
+      "addr": 658516,
+      "len": 11,
+      "en": "from Tetris"
+    },
+    {
+      "offset": "0x0A0C60",
+      "addr": 658528,
+      "len": 8,
+      "en": "experts."
+    },
+    {
+      "offset": "0x0A0C6A",
+      "addr": 658538,
+      "len": 17,
+      "en": "Sincerely, Donald"
+    },
+    {
+      "offset": "0x0A0C82",
+      "addr": 658562,
+      "len": 16,
+      "en": "I've gone to the"
+    },
+    {
+      "offset": "0x0A0C93",
+      "addr": 658579,
+      "len": 11,
+      "en": "Tetris Coin"
+    },
+    {
+      "offset": "0x0A0CA0",
+      "addr": 658592,
+      "len": 18,
+      "en": "Rally. This year I"
+    },
+    {
+      "offset": "0x0A0CB3",
+      "addr": 658611,
+      "len": 12,
+      "en": " have coin #"
+    },
+    {
+      "offset": "0x0A0CC5",
+      "addr": 658629,
+      "len": 12,
+      "en": "Come find me"
+    },
+    {
+      "offset": "0x0A0CD3",
+      "addr": 658643,
+      "len": 6,
+      "en": "if you"
+    },
+    {
+      "offset": "0x0A0CDA",
+      "addr": 658650,
+      "len": 12,
+      "en": "want to play"
+    },
+    {
+      "offset": "0x0A0CE8",
+      "addr": 658664,
+      "len": 15,
+      "en": "my Tetris game."
+    },
+    {
+      "offset": "0x0A0CF8",
+      "addr": 658680,
+      "len": 16,
+      "en": "Sincerely, Goofy"
+    },
+    {
+      "offset": "0x0A0D0F",
+      "addr": 658703,
+      "len": 18,
+      "en": "I am very proud of"
+    },
+    {
+      "offset": "0x0A0D22",
+      "addr": 658722,
+      "len": 14,
+      "en": "my Tetris this"
+    },
+    {
+      "offset": "0x0A0D32",
+      "addr": 658738,
+      "len": 12,
+      "en": "year. I have"
+    },
+    {
+      "offset": "0x0A0D3F",
+      "addr": 658751,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0A0D48",
+      "addr": 658760,
+      "len": 9,
+      "en": ". Please "
+    },
+    {
+      "offset": "0x0A0D53",
+      "addr": 658771,
+      "len": 17,
+      "en": "come challenge me"
+    },
+    {
+      "offset": "0x0A0D65",
+      "addr": 658789,
+      "len": 15,
+      "en": "if you want the"
+    },
+    {
+      "offset": "0x0A0D76",
+      "addr": 658806,
+      "len": 5,
+      "en": "coin."
+    },
+    {
+      "offset": "0x0A0D7C",
+      "addr": 658812,
+      "len": 16,
+      "en": "Sincerely, Daisy"
+    },
+    {
+      "offset": "0x0A0D93",
+      "addr": 658835,
+      "len": 18,
+      "en": "I am at the Tetris"
+    },
+    {
+      "offset": "0x0A0DA6",
+      "addr": 658854,
+      "len": 11,
+      "en": "Coin Rally."
+    },
+    {
+      "offset": "0x0A0DB3",
+      "addr": 658867,
+      "len": 16,
+      "en": "This year I have"
+    },
+    {
+      "offset": "0x0A0DC4",
+      "addr": 658884,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0A0DCD",
+      "addr": 658893,
+      "len": 6,
+      "en": ". Come"
+    },
+    {
+      "offset": "0x0A0DD5",
+      "addr": 658901,
+      "len": 15,
+      "en": "challenge me in"
+    },
+    {
+      "offset": "0x0A0DE5",
+      "addr": 658917,
+      "len": 13,
+      "en": "Tetris if you"
+    },
+    {
+      "offset": "0x0A0DF4",
+      "addr": 658932,
+      "len": 13,
+      "en": "think you can"
+    },
+    {
+      "offset": "0x0A0E02",
+      "addr": 658946,
+      "len": 8,
+      "en": "beat me!"
+    },
+    {
+      "offset": "0x0A0E0C",
+      "addr": 658956,
+      "len": 15,
+      "en": "Sincerely, Pete"
+    },
+    {
+      "offset": "0x0A0E22",
+      "addr": 658978,
+      "len": 15,
+      "en": "Hi there! We're"
+    },
+    {
+      "offset": "0x0A0E32",
+      "addr": 658994,
+      "len": 14,
+      "en": "off having fun"
+    },
+    {
+      "offset": "0x0A0E42",
+      "addr": 659010,
+      "len": 13,
+      "en": "in the woods!"
+    },
+    {
+      "offset": "0x0A0E50",
+      "addr": 659024,
+      "len": 15,
+      "en": "If you want our"
+    },
+    {
+      "offset": "0x0A0E61",
+      "addr": 659041,
+      "len": 15,
+      "en": "coin, come find"
+    },
+    {
+      "offset": "0x0A0E71",
+      "addr": 659057,
+      "len": 9,
+      "en": "us there."
+    },
+    {
+      "offset": "0x0A0E7C",
+      "addr": 659068,
+      "len": 14,
+      "en": "We have coin #"
+    },
+    {
+      "offset": "0x0A0E8F",
+      "addr": 659087,
+      "len": 17,
+      "en": "But remember only"
+    },
+    {
+      "offset": "0x0A0EA2",
+      "addr": 659106,
+      "len": 17,
+      "en": "one of us has the"
+    },
+    {
+      "offset": "0x0A0EB4",
+      "addr": 659124,
+      "len": 5,
+      "en": "coin!"
+    },
+    {
+      "offset": "0x0A0EBB",
+      "addr": 659131,
+      "len": 10,
+      "en": "Sincerely,"
+    },
+    {
+      "offset": "0x0A0EC6",
+      "addr": 659142,
+      "len": 11,
+      "en": "Chip & Dale"
+    },
+    {
+      "offset": "0x0A0ED8",
+      "addr": 659160,
+      "len": 13,
+      "en": "We're in town"
+    },
+    {
+      "offset": "0x0A0EE6",
+      "addr": 659174,
+      "len": 16,
+      "en": "waiting for your"
+    },
+    {
+      "offset": "0x0A0EF8",
+      "addr": 659192,
+      "len": 18,
+      "en": "challenge. We have"
+    },
+    {
+      "offset": "0x0A0F0B",
+      "addr": 659211,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0A0F1C",
+      "addr": 659228,
+      "len": 16,
+      "en": "Can you win the "
+    },
+    {
+      "offset": "0x0A0F2D",
+      "addr": 659245,
+      "len": 14,
+      "en": "Tetris game we"
+    },
+    {
+      "offset": "0x0A0F3D",
+      "addr": 659261,
+      "len": 8,
+      "en": "created?"
+    },
+    {
+      "offset": "0x0A0F46",
+      "addr": 659270,
+      "len": 17,
+      "en": "We can't wait for"
+    },
+    {
+      "offset": "0x0A0F59",
+      "addr": 659289,
+      "len": 15,
+      "en": "your challenge!"
+    },
+    {
+      "offset": "0x0A0F6F",
+      "addr": 659311,
+      "len": 13,
+      "en": "Huey, Duey or"
+    },
+    {
+      "offset": "0x0A0F7D",
+      "addr": 659325,
+      "len": 5,
+      "en": "Luey?"
+    },
+    {
+      "offset": "0x0A0F84",
+      "addr": 659332,
+      "len": 12,
+      "en": "Can you find"
+    },
+    {
+      "offset": "0x0A0F91",
+      "addr": 659345,
+      "len": 15,
+      "en": "which one of us"
+    },
+    {
+      "offset": "0x0A0FA2",
+      "addr": 659362,
+      "len": 13,
+      "en": "has the coin?"
+    },
+    {
+      "offset": "0x0A0FB6",
+      "addr": 659382,
+      "len": 16,
+      "en": "I am so proud of"
+    },
+    {
+      "offset": "0x0A0FC7",
+      "addr": 659399,
+      "len": 14,
+      "en": "my Tetris game"
+    },
+    {
+      "offset": "0x0A0FD7",
+      "addr": 659415,
+      "len": 10,
+      "en": "this year."
+    },
+    {
+      "offset": "0x0A0FE2",
+      "addr": 659426,
+      "len": 16,
+      "en": "Please challenge"
+    },
+    {
+      "offset": "0x0A0FF4",
+      "addr": 659444,
+      "len": 16,
+      "en": "me if you see me"
+    },
+    {
+      "offset": "0x0A1005",
+      "addr": 659461,
+      "len": 8,
+      "en": "in town."
+    },
+    {
+      "offset": "0x0A100F",
+      "addr": 659471,
+      "len": 10,
+      "en": "Sincerely,"
+    },
+    {
+      "offset": "0x0A101A",
+      "addr": 659482,
+      "len": 14,
+      "en": "Clarabelle Cow"
+    },
+    {
+      "offset": "0x0A102F",
+      "addr": 659503,
+      "len": 15,
+      "en": "I have finished"
+    },
+    {
+      "offset": "0x0A103F",
+      "addr": 659519,
+      "len": 14,
+      "en": "my best Tetris"
+    },
+    {
+      "offset": "0x0A104F",
+      "addr": 659535,
+      "len": 14,
+      "en": "challenge yet!"
+    },
+    {
+      "offset": "0x0A105E",
+      "addr": 659550,
+      "len": 16,
+      "en": "I am looking for"
+    },
+    {
+      "offset": "0x0A1070",
+      "addr": 659568,
+      "len": 16,
+      "en": "players with the"
+    },
+    {
+      "offset": "0x0A1081",
+      "addr": 659585,
+      "len": 13,
+      "en": "confidence to"
+    },
+    {
+      "offset": "0x0A1090",
+      "addr": 659600,
+      "len": 14,
+      "en": "win my Tetris."
+    },
+    {
+      "offset": "0x0A10A0",
+      "addr": 659616,
+      "len": 10,
+      "en": "Sincerely,"
+    },
+    {
+      "offset": "0x0A10AB",
+      "addr": 659627,
+      "len": 18,
+      "en": "Horace Horsecollar"
+    },
+    {
+      "offset": "0x0A10C4",
+      "addr": 659652,
+      "len": 10,
+      "en": "Event Info"
+    },
+    {
+      "offset": "0x0A10D0",
+      "addr": 659664,
+      "len": 18,
+      "en": "Join our event and"
+    },
+    {
+      "offset": "0x0A10E3",
+      "addr": 659683,
+      "len": 10,
+      "en": "get coin #"
+    },
+    {
+      "offset": "0x0A10F3",
+      "addr": 659699,
+      "len": 18,
+      "en": "We look forward to"
+    },
+    {
+      "offset": "0x0A1106",
+      "addr": 659718,
+      "len": 11,
+      "en": "your entry."
+    },
+    {
+      "offset": "0x0A1118",
+      "addr": 659736,
+      "len": 16,
+      "en": "Please wait here"
+    },
+    {
+      "offset": "0x0A1129",
+      "addr": 659753,
+      "len": 12,
+      "en": "for the bus."
+    },
+    {
+      "offset": "0x0A113C",
+      "addr": 659772,
+      "len": 14,
+      "en": "Word is...Pete"
+    },
+    {
+      "offset": "0x0A114B",
+      "addr": 659787,
+      "len": 11,
+      "en": "plans to do"
+    },
+    {
+      "offset": "0x0A1158",
+      "addr": 659800,
+      "len": 14,
+      "en": "something evil"
+    },
+    {
+      "offset": "0x0A1167",
+      "addr": 659815,
+      "len": 14,
+      "en": "if he wins the"
+    },
+    {
+      "offset": "0x0A1177",
+      "addr": 659831,
+      "len": 15,
+      "en": "Mayor for a Day"
+    },
+    {
+      "offset": "0x0A1187",
+      "addr": 659847,
+      "len": 9,
+      "en": "election."
+    },
+    {
+      "offset": "0x0A1197",
+      "addr": 659863,
+      "len": 17,
+      "en": "Word is...there's"
+    },
+    {
+      "offset": "0x0A11A9",
+      "addr": 659881,
+      "len": 13,
+      "en": "a coin in the"
+    },
+    {
+      "offset": "0x0A11B8",
+      "addr": 659896,
+      "len": 16,
+      "en": "manhole near the"
+    },
+    {
+      "offset": "0x0A11CA",
+      "addr": 659914,
+      "len": 11,
+      "en": "trolley bus"
+    },
+    {
+      "offset": "0x0A11D6",
+      "addr": 659926,
+      "len": 8,
+      "en": "station."
+    },
+    {
+      "offset": "0x0A11E5",
+      "addr": 659941,
+      "len": 17,
+      "en": "Word is...there's"
+    },
+    {
+      "offset": "0x0A11F7",
+      "addr": 659959,
+      "len": 13,
+      "en": "a coin in the"
+    },
+    {
+      "offset": "0x0A1206",
+      "addr": 659974,
+      "len": 12,
+      "en": "manhole near"
+    },
+    {
+      "offset": "0x0A1213",
+      "addr": 659987,
+      "len": 14,
+      "en": "Goofy's house."
+    },
+    {
+      "offset": "0x0A1228",
+      "addr": 660008,
+      "len": 17,
+      "en": "Word is...there's"
+    },
+    {
+      "offset": "0x0A123A",
+      "addr": 660026,
+      "len": 13,
+      "en": "a coin in the"
+    },
+    {
+      "offset": "0x0A1249",
+      "addr": 660041,
+      "len": 16,
+      "en": "manhole near the"
+    },
+    {
+      "offset": "0x0A125A",
+      "addr": 660058,
+      "len": 12,
+      "en": "woods' maze."
+    },
+    {
+      "offset": "0x0A126D",
+      "addr": 660077,
+      "len": 17,
+      "en": "Word is...there's"
+    },
+    {
+      "offset": "0x0A127F",
+      "addr": 660095,
+      "len": 13,
+      "en": "a coin in the"
+    },
+    {
+      "offset": "0x0A128E",
+      "addr": 660110,
+      "len": 12,
+      "en": "manhole near"
+    },
+    {
+      "offset": "0x0A129B",
+      "addr": 660123,
+      "len": 13,
+      "en": "Pete's house."
+    },
+    {
+      "offset": "0x0A12AF",
+      "addr": 660143,
+      "len": 17,
+      "en": "Word is...there's"
+    },
+    {
+      "offset": "0x0A12C1",
+      "addr": 660161,
+      "len": 13,
+      "en": "a coin in the"
+    },
+    {
+      "offset": "0x0A12D0",
+      "addr": 660176,
+      "len": 16,
+      "en": "manhole near the"
+    },
+    {
+      "offset": "0x0A12E1",
+      "addr": 660193,
+      "len": 5,
+      "en": "bank."
+    },
+    {
+      "offset": "0x0A12ED",
+      "addr": 660205,
+      "len": 18,
+      "en": "You can check your"
+    },
+    {
+      "offset": "0x0A1300",
+      "addr": 660224,
+      "len": 16,
+      "en": "current ranking "
+    },
+    {
+      "offset": "0x0A1312",
+      "addr": 660242,
+      "len": 2,
+      "en": "at"
+    },
+    {
+      "offset": "0x0A1315",
+      "addr": 660245,
+      "len": 18,
+      "en": "the Rally Station."
+    },
+    {
+      "offset": "0x0A132E",
+      "addr": 660270,
+      "len": 17,
+      "en": "Word is...you can"
+    },
+    {
+      "offset": "0x0A1340",
+      "addr": 660288,
+      "len": 11,
+      "en": "find a coin"
+    },
+    {
+      "offset": "0x0A134D",
+      "addr": 660301,
+      "len": 13,
+      "en": "if you get on"
+    },
+    {
+      "offset": "0x0A135B",
+      "addr": 660315,
+      "len": 14,
+      "en": "a trolley bus."
+    },
+    {
+      "offset": "0x0A1370",
+      "addr": 660336,
+      "len": 17,
+      "en": "Word is...you can"
+    },
+    {
+      "offset": "0x0A1382",
+      "addr": 660354,
+      "len": 10,
+      "en": "get coin #"
+    },
+    {
+      "offset": "0x0A138F",
+      "addr": 660367,
+      "len": 3,
+      "en": " if"
+    },
+    {
+      "offset": "0x0A1394",
+      "addr": 660372,
+      "len": 16,
+      "en": "you win a Tetris"
+    },
+    {
+      "offset": "0x0A13A5",
+      "addr": 660389,
+      "len": 17,
+      "en": "game in the park."
+    },
+    {
+      "offset": "0x0A13BD",
+      "addr": 660413,
+      "len": 17,
+      "en": "Word is...you can"
+    },
+    {
+      "offset": "0x0A13CF",
+      "addr": 660431,
+      "len": 10,
+      "en": "get coin #"
+    },
+    {
+      "offset": "0x0A13DC",
+      "addr": 660444,
+      "len": 3,
+      "en": " if"
+    },
+    {
+      "offset": "0x0A13E1",
+      "addr": 660449,
+      "len": 16,
+      "en": "you win a Tetris"
+    },
+    {
+      "offset": "0x0A13F3",
+      "addr": 660467,
+      "len": 16,
+      "en": "game at the fire"
+    },
+    {
+      "offset": "0x0A1404",
+      "addr": 660484,
+      "len": 8,
+      "en": "station."
+    },
+    {
+      "offset": "0x0A1413",
+      "addr": 660499,
+      "len": 17,
+      "en": "Word is...you can"
+    },
+    {
+      "offset": "0x0A1425",
+      "addr": 660517,
+      "len": 10,
+      "en": "get coin #"
+    },
+    {
+      "offset": "0x0A1432",
+      "addr": 660530,
+      "len": 3,
+      "en": " if"
+    },
+    {
+      "offset": "0x0A1437",
+      "addr": 660535,
+      "len": 16,
+      "en": "you win a Tetris"
+    },
+    {
+      "offset": "0x0A1448",
+      "addr": 660552,
+      "len": 17,
+      "en": "game in the bank."
+    },
+    {
+      "offset": "0x0A1460",
+      "addr": 660576,
+      "len": 16,
+      "en": "Here are some of"
+    },
+    {
+      "offset": "0x0A1471",
+      "addr": 660593,
+      "len": 9,
+      "en": "the color"
+    },
+    {
+      "offset": "0x0A147C",
+      "addr": 660604,
+      "len": 16,
+      "en": "combinations you"
+    },
+    {
+      "offset": "0x0A148D",
+      "addr": 660621,
+      "len": 11,
+      "en": "need to win"
+    },
+    {
+      "offset": "0x0A149A",
+      "addr": 660634,
+      "len": 13,
+      "en": "Signal Tetris"
+    },
+    {
+      "offset": "0x0A14A8",
+      "addr": 660648,
+      "len": 17,
+      "en": "at Hidden Island."
+    },
+    {
+      "offset": "0x0A14C5",
+      "addr": 660677,
+      "len": 3,
+      "en": "Hi "
+    },
+    {
+      "offset": "0x0A14CD",
+      "addr": 660685,
+      "len": 18,
+      "en": "How are you today?"
+    },
+    {
+      "offset": "0x0A14E6",
+      "addr": 660710,
+      "len": 14,
+      "en": "I wonder who's"
+    },
+    {
+      "offset": "0x0A14F6",
+      "addr": 660726,
+      "len": 17,
+      "en": "going to win this"
+    },
+    {
+      "offset": "0x0A1508",
+      "addr": 660744,
+      "len": 5,
+      "en": "year?"
+    },
+    {
+      "offset": "0x0A1514",
+      "addr": 660756,
+      "len": 14,
+      "en": "Hi ya' Minnie!"
+    },
+    {
+      "offset": "0x0A1523",
+      "addr": 660771,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0A1536",
+      "addr": 660790,
+      "len": 12,
+      "en": "play Magical"
+    },
+    {
+      "offset": "0x0A1543",
+      "addr": 660803,
+      "len": 15,
+      "en": "Tetris with me?"
+    },
+    {
+      "offset": "0x0A1554",
+      "addr": 660820,
+      "len": 12,
+      "en": "My coins are"
+    },
+    {
+      "offset": "0x0A1561",
+      "addr": 660833,
+      "len": 9,
+      "en": "numbered:"
+    },
+    {
+      "offset": "0x0A1576",
+      "addr": 660854,
+      "len": 10,
+      "en": "Hi Mickey!"
+    },
+    {
+      "offset": "0x0A1581",
+      "addr": 660865,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0A1594",
+      "addr": 660884,
+      "len": 18,
+      "en": "play Updown Tetris"
+    },
+    {
+      "offset": "0x0A15A7",
+      "addr": 660903,
+      "len": 8,
+      "en": "with me?"
+    },
+    {
+      "offset": "0x0A15B1",
+      "addr": 660913,
+      "len": 12,
+      "en": "My coins are"
+    },
+    {
+      "offset": "0x0A15BE",
+      "addr": 660926,
+      "len": 9,
+      "en": "numbered:"
+    },
+    {
+      "offset": "0x0A15D3",
+      "addr": 660947,
+      "len": 8,
+      "en": "Hi Pete!"
+    },
+    {
+      "offset": "0x0A15DC",
+      "addr": 660956,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0A15EF",
+      "addr": 660975,
+      "len": 18,
+      "en": "play Updown Tetris"
+    },
+    {
+      "offset": "0x0A1602",
+      "addr": 660994,
+      "len": 8,
+      "en": "with me?"
+    },
+    {
+      "offset": "0x0A160C",
+      "addr": 661004,
+      "len": 12,
+      "en": "My coins are"
+    },
+    {
+      "offset": "0x0A1619",
+      "addr": 661017,
+      "len": 9,
+      "en": "numbered:"
+    },
+    {
+      "offset": "0x0A162E",
+      "addr": 661038,
+      "len": 10,
+      "en": "Hey Goofy!"
+    },
+    {
+      "offset": "0x0A1639",
+      "addr": 661049,
+      "len": 16,
+      "en": "Let's see who is"
+    },
+    {
+      "offset": "0x0A164B",
+      "addr": 661067,
+      "len": 17,
+      "en": "better at Magical"
+    },
+    {
+      "offset": "0x0A165D",
+      "addr": 661085,
+      "len": 7,
+      "en": "Tetris!"
+    },
+    {
+      "offset": "0x0A1666",
+      "addr": 661094,
+      "len": 12,
+      "en": "My coins are"
+    },
+    {
+      "offset": "0x0A1673",
+      "addr": 661107,
+      "len": 9,
+      "en": "numbered:"
+    },
+    {
+      "offset": "0x0A1688",
+      "addr": 661128,
+      "len": 9,
+      "en": "Sir Pete!"
+    },
+    {
+      "offset": "0x0A1693",
+      "addr": 661139,
+      "len": 6,
+      "en": "I have"
+    },
+    {
+      "offset": "0x0A169A",
+      "addr": 661146,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0A16A6",
+      "addr": 661158,
+      "len": 14,
+      "en": "Do you want to"
+    },
+    {
+      "offset": "0x0A16B5",
+      "addr": 661173,
+      "len": 13,
+      "en": "play Towering"
+    },
+    {
+      "offset": "0x0A16C4",
+      "addr": 661188,
+      "len": 7,
+      "en": "Tetris?"
+    },
+    {
+      "offset": "0x0A16D1",
+      "addr": 661201,
+      "len": 16,
+      "en": "Sir Pete! I have"
+    },
+    {
+      "offset": "0x0A16E2",
+      "addr": 661218,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0A16EE",
+      "addr": 661230,
+      "len": 17,
+      "en": "Are you ready for"
+    },
+    {
+      "offset": "0x0A1700",
+      "addr": 661248,
+      "len": 16,
+      "en": "the challenge of"
+    },
+    {
+      "offset": "0x0A1712",
+      "addr": 661266,
+      "len": 16,
+      "en": "Towering Tetris?"
+    },
+    {
+      "offset": "0x0A1728",
+      "addr": 661288,
+      "len": 10,
+      "en": "Hi Donald!"
+    },
+    {
+      "offset": "0x0A1733",
+      "addr": 661299,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0A1746",
+      "addr": 661318,
+      "len": 12,
+      "en": "play Magical"
+    },
+    {
+      "offset": "0x0A1753",
+      "addr": 661331,
+      "len": 15,
+      "en": "Tetris with me?"
+    },
+    {
+      "offset": "0x0A1764",
+      "addr": 661348,
+      "len": 12,
+      "en": "My coins are"
+    },
+    {
+      "offset": "0x0A1771",
+      "addr": 661361,
+      "len": 9,
+      "en": "numbered:"
+    },
+    {
+      "offset": "0x0A1785",
+      "addr": 661381,
+      "len": 17,
+      "en": "Clear lines until"
+    },
+    {
+      "offset": "0x0A1797",
+      "addr": 661399,
+      "len": 13,
+      "en": "you clear the"
+    },
+    {
+      "offset": "0x0A17A6",
+      "addr": 661414,
+      "len": 13,
+      "en": "keyhole mark."
+    },
+    {
+      "offset": "0x0A17B4",
+      "addr": 661428,
+      "len": 15,
+      "en": "Understand? Now"
+    },
+    {
+      "offset": "0x0A17C5",
+      "addr": 661445,
+      "len": 9,
+      "en": "let's get"
+    },
+    {
+      "offset": "0x0A17CF",
+      "addr": 661455,
+      "len": 8,
+      "en": "started!"
+    },
+    {
+      "offset": "0x0A17DD",
+      "addr": 661469,
+      "len": 15,
+      "en": "The game is won"
+    },
+    {
+      "offset": "0x0A17EE",
+      "addr": 661486,
+      "len": 4,
+      "en": "when"
+    },
+    {
+      "offset": "0x0A17F3",
+      "addr": 661491,
+      "len": 13,
+      "en": "the colors of"
+    },
+    {
+      "offset": "0x0A1802",
+      "addr": 661506,
+      "len": 18,
+      "en": "your bottom signal"
+    },
+    {
+      "offset": "0x0A1815",
+      "addr": 661525,
+      "len": 16,
+      "en": "match the colors"
+    },
+    {
+      "offset": "0x0A1827",
+      "addr": 661543,
+      "len": 14,
+      "en": "in the sample."
+    },
+    {
+      "offset": "0x0A1836",
+      "addr": 661558,
+      "len": 12,
+      "en": "Let's start!"
+    },
+    {
+      "offset": "0x0A1848",
+      "addr": 661576,
+      "len": 16,
+      "en": "You win the game"
+    },
+    {
+      "offset": "0x0A1859",
+      "addr": 661593,
+      "len": 14,
+      "en": "when you clear"
+    },
+    {
+      "offset": "0x0A1869",
+      "addr": 661609,
+      "len": 13,
+      "en": "all the acorn"
+    },
+    {
+      "offset": "0x0A1877",
+      "addr": 661623,
+      "len": 12,
+      "en": "marks on the"
+    },
+    {
+      "offset": "0x0A1885",
+      "addr": 661637,
+      "len": 13,
+      "en": "screen. Let's"
+    },
+    {
+      "offset": "0x0A1893",
+      "addr": 661651,
+      "len": 12,
+      "en": "get started!"
+    },
+    {
+      "offset": "0x0A18A5",
+      "addr": 661669,
+      "len": 13,
+      "en": "The rules are"
+    },
+    {
+      "offset": "0x0A18B3",
+      "addr": 661683,
+      "len": 7,
+      "en": "simple."
+    },
+    {
+      "offset": "0x0A18BC",
+      "addr": 661692,
+      "len": 5,
+      "en": "Clear"
+    },
+    {
+      "offset": "0x0A18C5",
+      "addr": 661701,
+      "len": 14,
+      "en": " lines or more"
+    },
+    {
+      "offset": "0x0A18D5",
+      "addr": 661717,
+      "len": 15,
+      "en": "within the time"
+    },
+    {
+      "offset": "0x0A18E5",
+      "addr": 661733,
+      "len": 16,
+      "en": "limit! Let's go!"
+    },
+    {
+      "offset": "0x0A18FB",
+      "addr": 661755,
+      "len": 13,
+      "en": "The rules are"
+    },
+    {
+      "offset": "0x0A1909",
+      "addr": 661769,
+      "len": 7,
+      "en": "simple."
+    },
+    {
+      "offset": "0x0A1912",
+      "addr": 661778,
+      "len": 5,
+      "en": "Clear"
+    },
+    {
+      "offset": "0x0A191B",
+      "addr": 661787,
+      "len": 14,
+      "en": " lines or more"
+    },
+    {
+      "offset": "0x0A192B",
+      "addr": 661803,
+      "len": 15,
+      "en": "within the time"
+    },
+    {
+      "offset": "0x0A193B",
+      "addr": 661819,
+      "len": 16,
+      "en": "limit! Let's go!"
+    },
+    {
+      "offset": "0x0A1951",
+      "addr": 661841,
+      "len": 14,
+      "en": "Ha! No one can"
+    },
+    {
+      "offset": "0x0A1960",
+      "addr": 661856,
+      "len": 7,
+      "en": "beat my"
+    },
+    {
+      "offset": "0x0A1969",
+      "addr": 661865,
+      "len": 16,
+      "en": "Towering Tetris!"
+    },
+    {
+      "offset": "0x0A197F",
+      "addr": 661887,
+      "len": 12,
+      "en": "Big Bad Wolf"
+    },
+    {
+      "offset": "0x0A198C",
+      "addr": 661900,
+      "len": 12,
+      "en": "is the best!"
+    },
+    {
+      "offset": "0x0A199E",
+      "addr": 661918,
+      "len": 16,
+      "en": "You're not going"
+    },
+    {
+      "offset": "0x0A19AF",
+      "addr": 661935,
+      "len": 11,
+      "en": "to play me?"
+    },
+    {
+      "offset": "0x0A19BC",
+      "addr": 661948,
+      "len": 17,
+      "en": "Fine be that way!"
+    },
+    {
+      "offset": "0x0A19D3",
+      "addr": 661971,
+      "len": 14,
+      "en": "Not right now?"
+    },
+    {
+      "offset": "0x0A19E3",
+      "addr": 661987,
+      "len": 15,
+      "en": "Very well then,"
+    },
+    {
+      "offset": "0x0A19F3",
+      "addr": 662003,
+      "len": 8,
+      "en": "goodbye!"
+    },
+    {
+      "offset": "0x0A1A01",
+      "addr": 662017,
+      "len": 15,
+      "en": "What!? Then why"
+    },
+    {
+      "offset": "0x0A1A11",
+      "addr": 662033,
+      "len": 17,
+      "en": "have you come all"
+    },
+    {
+      "offset": "0x0A1A24",
+      "addr": 662052,
+      "len": 8,
+      "en": "the way?"
+    },
+    {
+      "offset": "0x0A1A32",
+      "addr": 662066,
+      "len": 14,
+      "en": "No? That's too"
+    },
+    {
+      "offset": "0x0A1A41",
+      "addr": 662081,
+      "len": 15,
+      "en": "bad. My game is"
+    },
+    {
+      "offset": "0x0A1A52",
+      "addr": 662098,
+      "len": 11,
+      "en": "really fun!"
+    },
+    {
+      "offset": "0x0A1A63",
+      "addr": 662115,
+      "len": 14,
+      "en": "No? That's too"
+    },
+    {
+      "offset": "0x0A1A72",
+      "addr": 662130,
+      "len": 4,
+      "en": "bad!"
+    },
+    {
+      "offset": "0x0A1A7C",
+      "addr": 662140,
+      "len": 3,
+      "en": "No!"
+    },
+    {
+      "offset": "0x0A1A81",
+      "addr": 662145,
+      "len": 16,
+      "en": "All my hard work"
+    },
+    {
+      "offset": "0x0A1A92",
+      "addr": 662162,
+      "len": 10,
+      "en": "is ruined!"
+    },
+    {
+      "offset": "0x0A1AA2",
+      "addr": 662178,
+      "len": 13,
+      "en": "Don't want to"
+    },
+    {
+      "offset": "0x0A1AB0",
+      "addr": 662192,
+      "len": 12,
+      "en": "play? OK try"
+    },
+    {
+      "offset": "0x0A1ABE",
+      "addr": 662206,
+      "len": 12,
+      "en": "again later!"
+    },
+    {
+      "offset": "0x0A1AD2",
+      "addr": 662226,
+      "len": 10,
+      "en": "Great job!"
+    },
+    {
+      "offset": "0x0A1ADD",
+      "addr": 662237,
+      "len": 9,
+      "en": "But I bet"
+    },
+    {
+      "offset": "0x0A1AE8",
+      "addr": 662248,
+      "len": 9,
+      "en": "you can't"
+    },
+    {
+      "offset": "0x0A1AF2",
+      "addr": 662258,
+      "len": 14,
+      "en": "beat me again!"
+    },
+    {
+      "offset": "0x0A1B07",
+      "addr": 662279,
+      "len": 9,
+      "en": "Good job!"
+    },
+    {
+      "offset": "0x0A1B12",
+      "addr": 662290,
+      "len": 16,
+      "en": "But I won't lose"
+    },
+    {
+      "offset": "0x0A1B23",
+      "addr": 662307,
+      "len": 10,
+      "en": "next time!"
+    },
+    {
+      "offset": "0x0A1B34",
+      "addr": 662324,
+      "len": 16,
+      "en": "Oh no... I won't"
+    },
+    {
+      "offset": "0x0A1B45",
+      "addr": 662341,
+      "len": 15,
+      "en": "lose next time!"
+    },
+    {
+      "offset": "0x0A1B5B",
+      "addr": 662363,
+      "len": 17,
+      "en": "Gosh you're good!"
+    },
+    {
+      "offset": "0x0A1B6D",
+      "addr": 662381,
+      "len": 16,
+      "en": "I need practice."
+    },
+    {
+      "offset": "0x0A1B84",
+      "addr": 662404,
+      "len": 12,
+      "en": "Noo! I can't"
+    },
+    {
+      "offset": "0x0A1B91",
+      "addr": 662417,
+      "len": 6,
+      "en": "lose!!"
+    },
+    {
+      "offset": "0x0A1B99",
+      "addr": 662425,
+      "len": 17,
+      "en": "Fine! I guess you"
+    },
+    {
+      "offset": "0x0A1BAB",
+      "addr": 662443,
+      "len": 14,
+      "en": "win! Here take"
+    },
+    {
+      "offset": "0x0A1BBB",
+      "addr": 662459,
+      "len": 10,
+      "en": "your coin!"
+    },
+    {
+      "offset": "0x0A1BCC",
+      "addr": 662476,
+      "len": 11,
+      "en": "How did you"
+    },
+    {
+      "offset": "0x0A1BD8",
+      "addr": 662488,
+      "len": 10,
+      "en": "defeat me?"
+    },
+    {
+      "offset": "0x0A1BE4",
+      "addr": 662500,
+      "len": 17,
+      "en": "Please don't tell"
+    },
+    {
+      "offset": "0x0A1BF6",
+      "addr": 662518,
+      "len": 17,
+      "en": "Sir Pete that you"
+    },
+    {
+      "offset": "0x0A1C09",
+      "addr": 662537,
+      "len": 8,
+      "en": "beat me."
+    },
+    {
+      "offset": "0x0A1C19",
+      "addr": 662553,
+      "len": 15,
+      "en": "No! How did you"
+    },
+    {
+      "offset": "0x0A1C29",
+      "addr": 662569,
+      "len": 14,
+      "en": "finish? You'll"
+    },
+    {
+      "offset": "0x0A1C39",
+      "addr": 662585,
+      "len": 13,
+      "en": "pay for this!"
+    },
+    {
+      "offset": "0x0A1C4D",
+      "addr": 662605,
+      "len": 11,
+      "en": "Oh you win!"
+    },
+    {
+      "offset": "0x0A1C59",
+      "addr": 662617,
+      "len": 17,
+      "en": "You're very good!"
+    },
+    {
+      "offset": "0x0A1C71",
+      "addr": 662641,
+      "len": 16,
+      "en": "Wow you're good!"
+    },
+    {
+      "offset": "0x0A1C82",
+      "addr": 662658,
+      "len": 17,
+      "en": "Here's your coin!"
+    },
+    {
+      "offset": "0x0A1C9A",
+      "addr": 662682,
+      "len": 18,
+      "en": "You won! I thought"
+    },
+    {
+      "offset": "0x0A1CAD",
+      "addr": 662701,
+      "len": 17,
+      "en": "no one would ever"
+    },
+    {
+      "offset": "0x0A1CC0",
+      "addr": 662720,
+      "len": 14,
+      "en": "beat my Tetris"
+    },
+    {
+      "offset": "0x0A1CCF",
+      "addr": 662735,
+      "len": 17,
+      "en": "design! Well, you"
+    },
+    {
+      "offset": "0x0A1CE2",
+      "addr": 662754,
+      "len": 17,
+      "en": "earned this coin."
+    },
+    {
+      "offset": "0x0A1CF4",
+      "addr": 662772,
+      "len": 12,
+      "en": "Here you go."
+    },
+    {
+      "offset": "0x0A1D07",
+      "addr": 662791,
+      "len": 14,
+      "en": "You win! And I"
+    },
+    {
+      "offset": "0x0A1D16",
+      "addr": 662806,
+      "len": 13,
+      "en": "thought I had"
+    },
+    {
+      "offset": "0x0A1D25",
+      "addr": 662821,
+      "len": 15,
+      "en": "the best design"
+    },
+    {
+      "offset": "0x0A1D35",
+      "addr": 662837,
+      "len": 16,
+      "en": "of all. Oh well,"
+    },
+    {
+      "offset": "0x0A1D47",
+      "addr": 662855,
+      "len": 12,
+      "en": "here you go."
+    },
+    {
+      "offset": "0x0A1D5B",
+      "addr": 662875,
+      "len": 16,
+      "en": "Good job! Here's"
+    },
+    {
+      "offset": "0x0A1D6C",
+      "addr": 662892,
+      "len": 10,
+      "en": "your coin!"
+    },
+    {
+      "offset": "0x0A1D7D",
+      "addr": 662909,
+      "len": 15,
+      "en": "You are a great"
+    },
+    {
+      "offset": "0x0A1D8D",
+      "addr": 662925,
+      "len": 14,
+      "en": "player! Here's"
+    },
+    {
+      "offset": "0x0A1D9D",
+      "addr": 662941,
+      "len": 10,
+      "en": "your coin!"
+    },
+    {
+      "offset": "0x0A1DAF",
+      "addr": 662959,
+      "len": 13,
+      "en": "Sir Pete, you"
+    },
+    {
+      "offset": "0x0A1DBD",
+      "addr": 662973,
+      "len": 11,
+      "en": "impress me!"
+    },
+    {
+      "offset": "0x0A1DCA",
+      "addr": 662986,
+      "len": 6,
+      "en": "You're"
+    },
+    {
+      "offset": "0x0A1DD1",
+      "addr": 662993,
+      "len": 18,
+      "en": "the Tetris master!"
+    },
+    {
+      "offset": "0x0A1DEA",
+      "addr": 663018,
+      "len": 12,
+      "en": "Nicely done,"
+    },
+    {
+      "offset": "0x0A1DF7",
+      "addr": 663031,
+      "len": 9,
+      "en": "Sir Pete!"
+    },
+    {
+      "offset": "0x0A1E02",
+      "addr": 663042,
+      "len": 11,
+      "en": "Incredible!"
+    },
+    {
+      "offset": "0x0A1E14",
+      "addr": 663060,
+      "len": 18,
+      "en": "Great game! Better"
+    },
+    {
+      "offset": "0x0A1E27",
+      "addr": 663079,
+      "len": 15,
+      "en": "luck next time."
+    },
+    {
+      "offset": "0x0A1E38",
+      "addr": 663096,
+      "len": 17,
+      "en": "I look forward to"
+    },
+    {
+      "offset": "0x0A1E4A",
+      "addr": 663114,
+      "len": 9,
+      "en": "your next"
+    },
+    {
+      "offset": "0x0A1E55",
+      "addr": 663125,
+      "len": 10,
+      "en": "challenge!"
+    },
+    {
+      "offset": "0x0A1E66",
+      "addr": 663142,
+      "len": 16,
+      "en": "See? I've gotten"
+    },
+    {
+      "offset": "0x0A1E77",
+      "addr": 663159,
+      "len": 7,
+      "en": "better!"
+    },
+    {
+      "offset": "0x0A1E80",
+      "addr": 663168,
+      "len": 10,
+      "en": "Let's play"
+    },
+    {
+      "offset": "0x0A1E8B",
+      "addr": 663179,
+      "len": 14,
+      "en": "together again"
+    },
+    {
+      "offset": "0x0A1E9B",
+      "addr": 663195,
+      "len": 5,
+      "en": "soon!"
+    },
+    {
+      "offset": "0x0A1EA7",
+      "addr": 663207,
+      "len": 14,
+      "en": "Oh boy! I win!"
+    },
+    {
+      "offset": "0x0A1EB6",
+      "addr": 663222,
+      "len": 9,
+      "en": "Now I get"
+    },
+    {
+      "offset": "0x0A1EC1",
+      "addr": 663233,
+      "len": 10,
+      "en": "your coin!"
+    },
+    {
+      "offset": "0x0A1ED3",
+      "addr": 663251,
+      "len": 13,
+      "en": "Golly! I win!"
+    },
+    {
+      "offset": "0x0A1EE8",
+      "addr": 663272,
+      "len": 14,
+      "en": "Ha! I win! Now"
+    },
+    {
+      "offset": "0x0A1EF7",
+      "addr": 663287,
+      "len": 11,
+      "en": "the coin is"
+    },
+    {
+      "offset": "0x0A1F04",
+      "addr": 663300,
+      "len": 5,
+      "en": "mine!"
+    },
+    {
+      "offset": "0x0A1F0A",
+      "addr": 663306,
+      "len": 14,
+      "en": "Do you dare to"
+    },
+    {
+      "offset": "0x0A1F1A",
+      "addr": 663322,
+      "len": 12,
+      "en": "challenge me"
+    },
+    {
+      "offset": "0x0A1F27",
+      "addr": 663335,
+      "len": 6,
+      "en": "again?"
+    },
+    {
+      "offset": "0x0A1F35",
+      "addr": 663349,
+      "len": 16,
+      "en": "Ha ha! Not quite"
+    },
+    {
+      "offset": "0x0A1F46",
+      "addr": 663366,
+      "len": 12,
+      "en": "good enough!"
+    },
+    {
+      "offset": "0x0A1F54",
+      "addr": 663380,
+      "len": 10,
+      "en": "Try again!"
+    },
+    {
+      "offset": "0x0A1F65",
+      "addr": 663397,
+      "len": 17,
+      "en": "No one can defeat"
+    },
+    {
+      "offset": "0x0A1F77",
+      "addr": 663415,
+      "len": 16,
+      "en": "the genius of my"
+    },
+    {
+      "offset": "0x0A1F89",
+      "addr": 663433,
+      "len": 14,
+      "en": "Tetris design!"
+    },
+    {
+      "offset": "0x0A1F9E",
+      "addr": 663454,
+      "len": 17,
+      "en": "Good game. Better"
+    },
+    {
+      "offset": "0x0A1FB0",
+      "addr": 663472,
+      "len": 15,
+      "en": "luck next time."
+    },
+    {
+      "offset": "0x0A1FC1",
+      "addr": 663489,
+      "len": 16,
+      "en": "Let's play again"
+    },
+    {
+      "offset": "0x0A1FD2",
+      "addr": 663506,
+      "len": 5,
+      "en": "soon!"
+    },
+    {
+      "offset": "0x0A1FDF",
+      "addr": 663519,
+      "len": 12,
+      "en": "Isn't Signal"
+    },
+    {
+      "offset": "0x0A1FEC",
+      "addr": 663532,
+      "len": 13,
+      "en": "Tetris great?"
+    },
+    {
+      "offset": "0x0A2000",
+      "addr": 663552,
+      "len": 14,
+      "en": "So what do you"
+    },
+    {
+      "offset": "0x0A200F",
+      "addr": 663567,
+      "len": 13,
+      "en": "think? Pretty"
+    },
+    {
+      "offset": "0x0A201E",
+      "addr": 663582,
+      "len": 16,
+      "en": "tough, isn't it?"
+    },
+    {
+      "offset": "0x0A202F",
+      "addr": 663599,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0A2042",
+      "addr": 663618,
+      "len": 10,
+      "en": "try again?"
+    },
+    {
+      "offset": "0x0A2053",
+      "addr": 663635,
+      "len": 14,
+      "en": "So what do you"
+    },
+    {
+      "offset": "0x0A2062",
+      "addr": 663650,
+      "len": 13,
+      "en": "think? Pretty"
+    },
+    {
+      "offset": "0x0A2071",
+      "addr": 663665,
+      "len": 16,
+      "en": "tough, isn't it?"
+    },
+    {
+      "offset": "0x0A2082",
+      "addr": 663682,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0A2095",
+      "addr": 663701,
+      "len": 10,
+      "en": "try again?"
+    },
+    {
+      "offset": "0x0A20A6",
+      "addr": 663718,
+      "len": 18,
+      "en": "Sorry! Better luck"
+    },
+    {
+      "offset": "0x0A20B9",
+      "addr": 663737,
+      "len": 10,
+      "en": "next time!"
+    },
+    {
+      "offset": "0x0A20CA",
+      "addr": 663754,
+      "len": 16,
+      "en": "Good try! I know"
+    },
+    {
+      "offset": "0x0A20DC",
+      "addr": 663772,
+      "len": 15,
+      "en": "you'll win next"
+    },
+    {
+      "offset": "0x0A20EC",
+      "addr": 663788,
+      "len": 5,
+      "en": "time."
+    },
+    {
+      "offset": "0x0A20F9",
+      "addr": 663801,
+      "len": 17,
+      "en": "Come on Sir Pete!"
+    },
+    {
+      "offset": "0x0A210B",
+      "addr": 663819,
+      "len": 17,
+      "en": "You can do better"
+    },
+    {
+      "offset": "0x0A211E",
+      "addr": 663838,
+      "len": 10,
+      "en": "than that!"
+    },
+    {
+      "offset": "0x0A2130",
+      "addr": 663856,
+      "len": 13,
+      "en": "What's wrong?"
+    },
+    {
+      "offset": "0x0A213E",
+      "addr": 663870,
+      "len": 15,
+      "en": "Are you sick or"
+    },
+    {
+      "offset": "0x0A214F",
+      "addr": 663887,
+      "len": 10,
+      "en": "something?"
+    },
+    {
+      "offset": "0x0A2160",
+      "addr": 663904,
+      "len": 14,
+      "en": "Looks like you"
+    },
+    {
+      "offset": "0x0A216F",
+      "addr": 663919,
+      "len": 16,
+      "en": "win. Too bad for"
+    },
+    {
+      "offset": "0x0A2181",
+      "addr": 663937,
+      "len": 17,
+      "en": "you, Big Bad Wolf"
+    },
+    {
+      "offset": "0x0A2193",
+      "addr": 663955,
+      "len": 13,
+      "en": "has the coin!"
+    },
+    {
+      "offset": "0x0A21A7",
+      "addr": 663975,
+      "len": 17,
+      "en": "I can't believe I"
+    },
+    {
+      "offset": "0x0A21B9",
+      "addr": 663993,
+      "len": 17,
+      "en": "lost! Too bad for"
+    },
+    {
+      "offset": "0x0A21CC",
+      "addr": 664012,
+      "len": 18,
+      "en": "you Weasel has the"
+    },
+    {
+      "offset": "0x0A21DF",
+      "addr": 664031,
+      "len": 18,
+      "en": "coins!! Ha ha ha!!"
+    },
+    {
+      "offset": "0x0A21F8",
+      "addr": 664056,
+      "len": 18,
+      "en": "Great job! But I'm"
+    },
+    {
+      "offset": "0x0A220B",
+      "addr": 664075,
+      "len": 14,
+      "en": "afraid I don't"
+    },
+    {
+      "offset": "0x0A221B",
+      "addr": 664091,
+      "len": 14,
+      "en": "have the coin!"
+    },
+    {
+      "offset": "0x0A2230",
+      "addr": 664112,
+      "len": 13,
+      "en": "Hey! You won!"
+    },
+    {
+      "offset": "0x0A223E",
+      "addr": 664126,
+      "len": 13,
+      "en": "What? A coin?"
+    },
+    {
+      "offset": "0x0A224D",
+      "addr": 664141,
+      "len": 13,
+      "en": "Sorry but you"
+    },
+    {
+      "offset": "0x0A225B",
+      "addr": 664155,
+      "len": 13,
+      "en": "need to check"
+    },
+    {
+      "offset": "0x0A226A",
+      "addr": 664170,
+      "len": 10,
+      "en": "with Dale."
+    },
+    {
+      "offset": "0x0A227C",
+      "addr": 664188,
+      "len": 14,
+      "en": "You win! What?"
+    },
+    {
+      "offset": "0x0A228B",
+      "addr": 664203,
+      "len": 16,
+      "en": "You want a coin?"
+    },
+    {
+      "offset": "0x0A229D",
+      "addr": 664221,
+      "len": 18,
+      "en": "Sorry but you need"
+    },
+    {
+      "offset": "0x0A22B0",
+      "addr": 664240,
+      "len": 16,
+      "en": "to talk to Chip."
+    },
+    {
+      "offset": "0x0A22C7",
+      "addr": 664263,
+      "len": 16,
+      "en": "Impressive! Good"
+    },
+    {
+      "offset": "0x0A22D8",
+      "addr": 664280,
+      "len": 17,
+      "en": "job! But the coin"
+    },
+    {
+      "offset": "0x0A22EB",
+      "addr": 664299,
+      "len": 14,
+      "en": "is actually in"
+    },
+    {
+      "offset": "0x0A22FA",
+      "addr": 664314,
+      "len": 12,
+      "en": "Clarabelle's"
+    },
+    {
+      "offset": "0x0A2308",
+      "addr": 664328,
+      "len": 13,
+      "en": "hands! Sorry!"
+    }
+  ],
+  "bank30_story": [
+    {
+      "offset": "0x0C0005",
+      "addr": 786437,
+      "len": 17,
+      "en": "Good job! But I'm"
+    },
+    {
+      "offset": "0x0C0017",
+      "addr": 786455,
+      "len": 13,
+      "en": "afraid Horace"
+    },
+    {
+      "offset": "0x0C0026",
+      "addr": 786470,
+      "len": 15,
+      "en": "Horsecollar has"
+    },
+    {
+      "offset": "0x0C0036",
+      "addr": 786486,
+      "len": 16,
+      "en": "the coin! Sorry!"
+    },
+    {
+      "offset": "0x0C004E",
+      "addr": 786510,
+      "len": 17,
+      "en": "Hmm... which coin"
+    },
+    {
+      "offset": "0x0C0061",
+      "addr": 786529,
+      "len": 14,
+      "en": "should I take?"
+    },
+    {
+      "offset": "0x0C007C",
+      "addr": 786556,
+      "len": 17,
+      "en": "Hmm... which coin"
+    },
+    {
+      "offset": "0x0C008F",
+      "addr": 786575,
+      "len": 14,
+      "en": "should I take?"
+    },
+    {
+      "offset": "0x0C00AA",
+      "addr": 786602,
+      "len": 17,
+      "en": "Hmm... which coin"
+    },
+    {
+      "offset": "0x0C00BD",
+      "addr": 786621,
+      "len": 14,
+      "en": "should I take?"
+    },
+    {
+      "offset": "0x0C00D8",
+      "addr": 786648,
+      "len": 17,
+      "en": "Hmm... which coin"
+    },
+    {
+      "offset": "0x0C00EB",
+      "addr": 786667,
+      "len": 14,
+      "en": "should I take?"
+    },
+    {
+      "offset": "0x0C0106",
+      "addr": 786694,
+      "len": 13,
+      "en": "Which coin do"
+    },
+    {
+      "offset": "0x0C0115",
+      "addr": 786709,
+      "len": 9,
+      "en": "you want?"
+    },
+    {
+      "offset": "0x0C012B",
+      "addr": 786731,
+      "len": 10,
+      "en": "You've got"
+    },
+    {
+      "offset": "0x0C0136",
+      "addr": 786742,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0C014B",
+      "addr": 786763,
+      "len": 8,
+      "en": "You lost"
+    },
+    {
+      "offset": "0x0C0154",
+      "addr": 786772,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0C0166",
+      "addr": 786790,
+      "len": 8,
+      "en": "You lost"
+    },
+    {
+      "offset": "0x0C016F",
+      "addr": 786799,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0C0181",
+      "addr": 786817,
+      "len": 8,
+      "en": "You lost"
+    },
+    {
+      "offset": "0x0C018A",
+      "addr": 786826,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0C019C",
+      "addr": 786844,
+      "len": 8,
+      "en": "You lost"
+    },
+    {
+      "offset": "0x0C01A5",
+      "addr": 786853,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0C01B7",
+      "addr": 786871,
+      "len": 8,
+      "en": "You lost"
+    },
+    {
+      "offset": "0x0C01C0",
+      "addr": 786880,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0C01D1",
+      "addr": 786897,
+      "len": 17,
+      "en": "Oops, you have no"
+    },
+    {
+      "offset": "0x0C01E3",
+      "addr": 786915,
+      "len": 6,
+      "en": "coins."
+    },
+    {
+      "offset": "0x0C01EB",
+      "addr": 786923,
+      "len": 12,
+      "en": "I can't play"
+    },
+    {
+      "offset": "0x0C01F8",
+      "addr": 786936,
+      "len": 14,
+      "en": "with you until"
+    },
+    {
+      "offset": "0x0C0208",
+      "addr": 786952,
+      "len": 16,
+      "en": "you have a coin!"
+    },
+    {
+      "offset": "0x0C021F",
+      "addr": 786975,
+      "len": 15,
+      "en": "Oh, you have no"
+    },
+    {
+      "offset": "0x0C022F",
+      "addr": 786991,
+      "len": 15,
+      "en": "coins with you."
+    },
+    {
+      "offset": "0x0C0240",
+      "addr": 787008,
+      "len": 12,
+      "en": "I can't play"
+    },
+    {
+      "offset": "0x0C024D",
+      "addr": 787021,
+      "len": 13,
+      "en": "with you yet!"
+    },
+    {
+      "offset": "0x0C0261",
+      "addr": 787041,
+      "len": 14,
+      "en": "You don't have"
+    },
+    {
+      "offset": "0x0C0270",
+      "addr": 787056,
+      "len": 10,
+      "en": "any coins."
+    },
+    {
+      "offset": "0x0C027C",
+      "addr": 787068,
+      "len": 13,
+      "en": "That means we"
+    },
+    {
+      "offset": "0x0C028A",
+      "addr": 787082,
+      "len": 15,
+      "en": "can't play yet!"
+    },
+    {
+      "offset": "0x0C02A0",
+      "addr": 787104,
+      "len": 15,
+      "en": "Sorry, we can't"
+    },
+    {
+      "offset": "0x0C02B0",
+      "addr": 787120,
+      "len": 14,
+      "en": "play until you"
+    },
+    {
+      "offset": "0x0C02C0",
+      "addr": 787136,
+      "len": 12,
+      "en": "have a coin."
+    },
+    {
+      "offset": "0x0C02D3",
+      "addr": 787155,
+      "len": 17,
+      "en": "Do not disturb me"
+    },
+    {
+      "offset": "0x0C02E5",
+      "addr": 787173,
+      "len": 17,
+      "en": "unless you have a"
+    },
+    {
+      "offset": "0x0C02F8",
+      "addr": 787192,
+      "len": 5,
+      "en": "coin!"
+    },
+    {
+      "offset": "0x0C0304",
+      "addr": 787204,
+      "len": 9,
+      "en": "Hi there!"
+    },
+    {
+      "offset": "0x0C030F",
+      "addr": 787215,
+      "len": 18,
+      "en": "Beautiful weather,"
+    },
+    {
+      "offset": "0x0C0322",
+      "addr": 787234,
+      "len": 9,
+      "en": "isn't it?"
+    },
+    {
+      "offset": "0x0C0332",
+      "addr": 787250,
+      "len": 9,
+      "en": "Hi there!"
+    },
+    {
+      "offset": "0x0C033D",
+      "addr": 787261,
+      "len": 16,
+      "en": "It's a marvelous"
+    },
+    {
+      "offset": "0x0C034E",
+      "addr": 787278,
+      "len": 4,
+      "en": "day!"
+    },
+    {
+      "offset": "0x0C0359",
+      "addr": 787289,
+      "len": 14,
+      "en": "How many coins"
+    },
+    {
+      "offset": "0x0C0368",
+      "addr": 787304,
+      "len": 11,
+      "en": "do you have"
+    },
+    {
+      "offset": "0x0C0375",
+      "addr": 787317,
+      "len": 7,
+      "en": "so far?"
+    },
+    {
+      "offset": "0x0C0383",
+      "addr": 787331,
+      "len": 9,
+      "en": "Hi there!"
+    },
+    {
+      "offset": "0x0C038D",
+      "addr": 787341,
+      "len": 14,
+      "en": "We meet again!"
+    },
+    {
+      "offset": "0x0C03A2",
+      "addr": 787362,
+      "len": 17,
+      "en": "Ha! I'm the best!"
+    },
+    {
+      "offset": "0x0C03B4",
+      "addr": 787380,
+      "len": 17,
+      "en": "I'm going to win!"
+    },
+    {
+      "offset": "0x0C03CD",
+      "addr": 787405,
+      "len": 18,
+      "en": "Oops! I don't need"
+    },
+    {
+      "offset": "0x0C03E0",
+      "addr": 787424,
+      "len": 10,
+      "en": "this coin!"
+    },
+    {
+      "offset": "0x0C03F2",
+      "addr": 787442,
+      "len": 14,
+      "en": "Oh no! I don't"
+    },
+    {
+      "offset": "0x0C0401",
+      "addr": 787457,
+      "len": 15,
+      "en": "need this coin!"
+    },
+    {
+      "offset": "0x0C0418",
+      "addr": 787480,
+      "len": 12,
+      "en": "I don't need"
+    },
+    {
+      "offset": "0x0C0425",
+      "addr": 787493,
+      "len": 10,
+      "en": "this coin!"
+    },
+    {
+      "offset": "0x0C0437",
+      "addr": 787511,
+      "len": 17,
+      "en": "I don't need this"
+    },
+    {
+      "offset": "0x0C0449",
+      "addr": 787529,
+      "len": 5,
+      "en": "coin!"
+    },
+    {
+      "offset": "0x0C0456",
+      "addr": 787542,
+      "len": 17,
+      "en": "Hey! I don't want"
+    },
+    {
+      "offset": "0x0C0468",
+      "addr": 787560,
+      "len": 10,
+      "en": "this coin!"
+    },
+    {
+      "offset": "0x0C0479",
+      "addr": 787577,
+      "len": 10,
+      "en": "Welcome to"
+    },
+    {
+      "offset": "0x0C0484",
+      "addr": 787588,
+      "len": 14,
+      "en": "Tetris Square!"
+    },
+    {
+      "offset": "0x0C0494",
+      "addr": 787604,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0C04A6",
+      "addr": 787622,
+      "len": 14,
+      "en": "play Challenge"
+    },
+    {
+      "offset": "0x0C04B6",
+      "addr": 787638,
+      "len": 14,
+      "en": "Tetris? If you"
+    },
+    {
+      "offset": "0x0C04C5",
+      "addr": 787653,
+      "len": 13,
+      "en": "win, you will"
+    },
+    {
+      "offset": "0x0C04D4",
+      "addr": 787668,
+      "len": 11,
+      "en": "get a coin!"
+    },
+    {
+      "offset": "0x0C04E1",
+      "addr": 787681,
+      "len": 14,
+      "en": "Give it a try?"
+    },
+    {
+      "offset": "0x0C04F6",
+      "addr": 787702,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x0C0503",
+      "addr": 787715,
+      "len": 13,
+      "en": "The rules are"
+    },
+    {
+      "offset": "0x0C0511",
+      "addr": 787729,
+      "len": 7,
+      "en": "simple!"
+    },
+    {
+      "offset": "0x0C051A",
+      "addr": 787738,
+      "len": 5,
+      "en": "Score"
+    },
+    {
+      "offset": "0x0C0523",
+      "addr": 787747,
+      "len": 7,
+      "en": " points"
+    },
+    {
+      "offset": "0x0C052C",
+      "addr": 787756,
+      "len": 14,
+      "en": "or more within"
+    },
+    {
+      "offset": "0x0C053B",
+      "addr": 787771,
+      "len": 15,
+      "en": "the time limit."
+    },
+    {
+      "offset": "0x0C054C",
+      "addr": 787788,
+      "len": 17,
+      "en": "The time limit is"
+    },
+    {
+      "offset": "0x0C0561",
+      "addr": 787809,
+      "len": 7,
+      "en": ". Score"
+    },
+    {
+      "offset": "0x0C056D",
+      "addr": 787821,
+      "len": 7,
+      "en": " points"
+    },
+    {
+      "offset": "0x0C0575",
+      "addr": 787829,
+      "len": 16,
+      "en": "within the time "
+    },
+    {
+      "offset": "0x0C0587",
+      "addr": 787847,
+      "len": 16,
+      "en": "limit. Let's go!"
+    },
+    {
+      "offset": "0x0C059E",
+      "addr": 787870,
+      "len": 12,
+      "en": "Magnificent!"
+    },
+    {
+      "offset": "0x0C05AB",
+      "addr": 787883,
+      "len": 11,
+      "en": "You've won!"
+    },
+    {
+      "offset": "0x0C05B8",
+      "addr": 787896,
+      "len": 17,
+      "en": "Keep up the great"
+    },
+    {
+      "offset": "0x0C05CA",
+      "addr": 787914,
+      "len": 16,
+      "en": "work and improve"
+    },
+    {
+      "offset": "0x0C05DC",
+      "addr": 787932,
+      "len": 18,
+      "en": "your Tetris skill."
+    },
+    {
+      "offset": "0x0C05EF",
+      "addr": 787951,
+      "len": 17,
+      "en": "Here's your coin."
+    },
+    {
+      "offset": "0x0C0607",
+      "addr": 787975,
+      "len": 16,
+      "en": "Sorry, you lost!"
+    },
+    {
+      "offset": "0x0C0618",
+      "addr": 787992,
+      "len": 15,
+      "en": "Keep trying and"
+    },
+    {
+      "offset": "0x0C0629",
+      "addr": 788009,
+      "len": 18,
+      "en": "please play again!"
+    },
+    {
+      "offset": "0x0C0642",
+      "addr": 788034,
+      "len": 14,
+      "en": "Everybody, try"
+    },
+    {
+      "offset": "0x0C0651",
+      "addr": 788049,
+      "len": 10,
+      "en": "your best!"
+    },
+    {
+      "offset": "0x0C0662",
+      "addr": 788066,
+      "len": 13,
+      "en": "Thank you for"
+    },
+    {
+      "offset": "0x0C0670",
+      "addr": 788080,
+      "len": 14,
+      "en": "using our bus."
+    },
+    {
+      "offset": "0x0C0680",
+      "addr": 788096,
+      "len": 14,
+      "en": "If you win our"
+    },
+    {
+      "offset": "0x0C068F",
+      "addr": 788111,
+      "len": 14,
+      "en": "special Signal"
+    },
+    {
+      "offset": "0x0C069F",
+      "addr": 788127,
+      "len": 18,
+      "en": "Tetris game, we'll"
+    },
+    {
+      "offset": "0x0C06B2",
+      "addr": 788146,
+      "len": 16,
+      "en": "give you a coin!"
+    },
+    {
+      "offset": "0x0C06C4",
+      "addr": 788164,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0C06D6",
+      "addr": 788182,
+      "len": 4,
+      "en": "try?"
+    },
+    {
+      "offset": "0x0C06E0",
+      "addr": 788192,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x0C06ED",
+      "addr": 788205,
+      "len": 15,
+      "en": "OK here are the"
+    },
+    {
+      "offset": "0x0C06FD",
+      "addr": 788221,
+      "len": 6,
+      "en": "rules."
+    },
+    {
+      "offset": "0x0C0705",
+      "addr": 788229,
+      "len": 11,
+      "en": "Turn all of"
+    },
+    {
+      "offset": "0x0C0711",
+      "addr": 788241,
+      "len": 11,
+      "en": "the signals"
+    },
+    {
+      "offset": "0x0C071E",
+      "addr": 788254,
+      "len": 16,
+      "en": "on the bottom of"
+    },
+    {
+      "offset": "0x0C072F",
+      "addr": 788271,
+      "len": 16,
+      "en": "the screen blue."
+    },
+    {
+      "offset": "0x0C0741",
+      "addr": 788289,
+      "len": 12,
+      "en": "Let's start!"
+    },
+    {
+      "offset": "0x0C0755",
+      "addr": 788309,
+      "len": 18,
+      "en": "Oh that's too bad."
+    },
+    {
+      "offset": "0x0C0768",
+      "addr": 788328,
+      "len": 16,
+      "en": "Maybe next time."
+    },
+    {
+      "offset": "0x0C077F",
+      "addr": 788351,
+      "len": 16,
+      "en": "Congratulations!"
+    },
+    {
+      "offset": "0x0C0791",
+      "addr": 788369,
+      "len": 10,
+      "en": "Great job,"
+    },
+    {
+      "offset": "0x0C07A2",
+      "addr": 788386,
+      "len": 13,
+      "en": "Here's a coin"
+    },
+    {
+      "offset": "0x0C07B0",
+      "addr": 788400,
+      "len": 8,
+      "en": "for you!"
+    },
+    {
+      "offset": "0x0C07C0",
+      "addr": 788416,
+      "len": 17,
+      "en": "The Power Station"
+    },
+    {
+      "offset": "0x0C07D2",
+      "addr": 788434,
+      "len": 16,
+      "en": "is closed today."
+    },
+    {
+      "offset": "0x0C07E4",
+      "addr": 788452,
+      "len": 17,
+      "en": "Feel free to play"
+    },
+    {
+      "offset": "0x0C07F6",
+      "addr": 788470,
+      "len": 12,
+      "en": "our original"
+    },
+    {
+      "offset": "0x0C0804",
+      "addr": 788484,
+      "len": 18,
+      "en": "Target Tetris game"
+    },
+    {
+      "offset": "0x0C0817",
+      "addr": 788503,
+      "len": 12,
+      "en": "if you like."
+    },
+    {
+      "offset": "0x0C0825",
+      "addr": 788517,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0C0837",
+      "addr": 788535,
+      "len": 4,
+      "en": "try?"
+    },
+    {
+      "offset": "0x0C0841",
+      "addr": 788545,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x0C084E",
+      "addr": 788558,
+      "len": 13,
+      "en": "The rules are"
+    },
+    {
+      "offset": "0x0C085C",
+      "addr": 788572,
+      "len": 17,
+      "en": "simple! Clear all"
+    },
+    {
+      "offset": "0x0C086F",
+      "addr": 788591,
+      "len": 18,
+      "en": "of the electricity"
+    },
+    {
+      "offset": "0x0C0882",
+      "addr": 788610,
+      "len": 15,
+      "en": "marks scattered"
+    },
+    {
+      "offset": "0x0C0893",
+      "addr": 788627,
+      "len": 13,
+      "en": "on the field."
+    },
+    {
+      "offset": "0x0C08A1",
+      "addr": 788641,
+      "len": 16,
+      "en": "Now let's start!"
+    },
+    {
+      "offset": "0x0C08B9",
+      "addr": 788665,
+      "len": 13,
+      "en": "Come back any"
+    },
+    {
+      "offset": "0x0C08C7",
+      "addr": 788679,
+      "len": 5,
+      "en": "time."
+    },
+    {
+      "offset": "0x0C08D3",
+      "addr": 788691,
+      "len": 11,
+      "en": "You've won!"
+    },
+    {
+      "offset": "0x0C08E0",
+      "addr": 788704,
+      "len": 12,
+      "en": "I'll have to"
+    },
+    {
+      "offset": "0x0C08ED",
+      "addr": 788717,
+      "len": 14,
+      "en": "design an even"
+    },
+    {
+      "offset": "0x0C08FD",
+      "addr": 788733,
+      "len": 16,
+      "en": "tougher one next"
+    },
+    {
+      "offset": "0x0C090E",
+      "addr": 788750,
+      "len": 5,
+      "en": "year!"
+    },
+    {
+      "offset": "0x0C091A",
+      "addr": 788762,
+      "len": 14,
+      "en": "We're off on a"
+    },
+    {
+      "offset": "0x0C0929",
+      "addr": 788777,
+      "len": 15,
+      "en": "Tetris holiday."
+    },
+    {
+      "offset": "0x0C093A",
+      "addr": 788794,
+      "len": 14,
+      "en": "Would you like"
+    },
+    {
+      "offset": "0x0C0949",
+      "addr": 788809,
+      "len": 10,
+      "en": "to try our"
+    },
+    {
+      "offset": "0x0C0955",
+      "addr": 788821,
+      "len": 14,
+      "en": "Signal Tetris?"
+    },
+    {
+      "offset": "0x0C0964",
+      "addr": 788836,
+      "len": 16,
+      "en": "If you clear it,"
+    },
+    {
+      "offset": "0x0C0976",
+      "addr": 788854,
+      "len": 16,
+      "en": "we'll give you a"
+    },
+    {
+      "offset": "0x0C0987",
+      "addr": 788871,
+      "len": 5,
+      "en": "coin."
+    },
+    {
+      "offset": "0x0C098E",
+      "addr": 788878,
+      "len": 11,
+      "en": "Interested?"
+    },
+    {
+      "offset": "0x0C09A0",
+      "addr": 788896,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x0C09AD",
+      "addr": 788909,
+      "len": 15,
+      "en": "The game is won"
+    },
+    {
+      "offset": "0x0C09BD",
+      "addr": 788925,
+      "len": 4,
+      "en": "when"
+    },
+    {
+      "offset": "0x0C09C3",
+      "addr": 788931,
+      "len": 18,
+      "en": "the colors of your"
+    },
+    {
+      "offset": "0x0C09D6",
+      "addr": 788950,
+      "len": 13,
+      "en": "bottom signal"
+    },
+    {
+      "offset": "0x0C09E5",
+      "addr": 788965,
+      "len": 16,
+      "en": "match the colors"
+    },
+    {
+      "offset": "0x0C09F6",
+      "addr": 788982,
+      "len": 14,
+      "en": "in the sample."
+    },
+    {
+      "offset": "0x0C0A06",
+      "addr": 788998,
+      "len": 13,
+      "en": "The sample is"
+    },
+    {
+      "offset": "0x0C0A15",
+      "addr": 789013,
+      "len": 18,
+      "en": "below your signal."
+    },
+    {
+      "offset": "0x0C0A2A",
+      "addr": 789034,
+      "len": 12,
+      "en": "Let's start!"
+    },
+    {
+      "offset": "0x0C0A3F",
+      "addr": 789055,
+      "len": 10,
+      "en": "Not ready?"
+    },
+    {
+      "offset": "0x0C0A4A",
+      "addr": 789066,
+      "len": 10,
+      "en": "Too bad..."
+    },
+    {
+      "offset": "0x0C0A5B",
+      "addr": 789083,
+      "len": 16,
+      "en": "Congratulations!"
+    },
+    {
+      "offset": "0x0C0A6D",
+      "addr": 789101,
+      "len": 18,
+      "en": "You've cleared it!"
+    },
+    {
+      "offset": "0x0C0A82",
+      "addr": 789122,
+      "len": 15,
+      "en": "You have earned"
+    },
+    {
+      "offset": "0x0C0A92",
+      "addr": 789138,
+      "len": 10,
+      "en": "this coin."
+    },
+    {
+      "offset": "0x0C0AA3",
+      "addr": 789155,
+      "len": 14,
+      "en": "Welcome to the"
+    },
+    {
+      "offset": "0x0C0AB2",
+      "addr": 789170,
+      "len": 14,
+      "en": "Hidden Island!"
+    },
+    {
+      "offset": "0x0C0AC2",
+      "addr": 789186,
+      "len": 15,
+      "en": "Did you get all"
+    },
+    {
+      "offset": "0x0C0AD2",
+      "addr": 789202,
+      "len": 13,
+      "en": "the hints you"
+    },
+    {
+      "offset": "0x0C0AE1",
+      "addr": 789217,
+      "len": 15,
+      "en": "need to win the"
+    },
+    {
+      "offset": "0x0C0AF1",
+      "addr": 789233,
+      "len": 13,
+      "en": "Signal Tetris"
+    },
+    {
+      "offset": "0x0C0B00",
+      "addr": 789248,
+      "len": 12,
+      "en": "game on this"
+    },
+    {
+      "offset": "0x0C0B0D",
+      "addr": 789261,
+      "len": 7,
+      "en": "island?"
+    },
+    {
+      "offset": "0x0C0B1A",
+      "addr": 789274,
+      "len": 6,
+      "en": "YES NO"
+    },
+    {
+      "offset": "0x0C0B27",
+      "addr": 789287,
+      "len": 17,
+      "en": "Good! Here're the"
+    },
+    {
+      "offset": "0x0C0B39",
+      "addr": 789305,
+      "len": 6,
+      "en": "rules!"
+    },
+    {
+      "offset": "0x0C0B41",
+      "addr": 789313,
+      "len": 15,
+      "en": "The game is won"
+    },
+    {
+      "offset": "0x0C0B52",
+      "addr": 789330,
+      "len": 8,
+      "en": "when you"
+    },
+    {
+      "offset": "0x0C0B5B",
+      "addr": 789339,
+      "len": 16,
+      "en": "match the colors"
+    },
+    {
+      "offset": "0x0C0B6D",
+      "addr": 789357,
+      "len": 16,
+      "en": "of the signal to"
+    },
+    {
+      "offset": "0x0C0B7E",
+      "addr": 789374,
+      "len": 16,
+      "en": "the hints you've"
+    },
+    {
+      "offset": "0x0C0B90",
+      "addr": 789392,
+      "len": 9,
+      "en": "gathered."
+    },
+    {
+      "offset": "0x0C0B9A",
+      "addr": 789402,
+      "len": 16,
+      "en": "Now let's begin!"
+    },
+    {
+      "offset": "0x0C0BB2",
+      "addr": 789426,
+      "len": 16,
+      "en": "Sorry, come back"
+    },
+    {
+      "offset": "0x0C0BC4",
+      "addr": 789444,
+      "len": 17,
+      "en": "when you know all"
+    },
+    {
+      "offset": "0x0C0BD6",
+      "addr": 789462,
+      "len": 13,
+      "en": "of the hints!"
+    },
+    {
+      "offset": "0x0C0BE9",
+      "addr": 789481,
+      "len": 16,
+      "en": "Well, all right!"
+    },
+    {
+      "offset": "0x0C0BFA",
+      "addr": 789498,
+      "len": 11,
+      "en": "I got every"
+    },
+    {
+      "offset": "0x0C0C07",
+      "addr": 789511,
+      "len": 15,
+      "en": "coin!! Now it's"
+    },
+    {
+      "offset": "0x0C0C17",
+      "addr": 789527,
+      "len": 16,
+      "en": "off to the rally"
+    },
+    {
+      "offset": "0x0C0C29",
+      "addr": 789545,
+      "len": 8,
+      "en": "station!"
+    },
+    {
+      "offset": "0x0C0C37",
+      "addr": 789559,
+      "len": 18,
+      "en": "Yeah! I have every"
+    },
+    {
+      "offset": "0x0C0C4A",
+      "addr": 789578,
+      "len": 16,
+      "en": "coin! Now to get"
+    },
+    {
+      "offset": "0x0C0C5C",
+      "addr": 789596,
+      "len": 12,
+      "en": "to the rally"
+    },
+    {
+      "offset": "0x0C0C69",
+      "addr": 789609,
+      "len": 9,
+      "en": "station!!"
+    },
+    {
+      "offset": "0x0C0C78",
+      "addr": 789624,
+      "len": 17,
+      "en": "I win! I have all"
+    },
+    {
+      "offset": "0x0C0C8A",
+      "addr": 789642,
+      "len": 15,
+      "en": "the coins!! Now"
+    },
+    {
+      "offset": "0x0C0C9B",
+      "addr": 789659,
+      "len": 14,
+      "en": "to head to the"
+    },
+    {
+      "offset": "0x0C0CAA",
+      "addr": 789674,
+      "len": 14,
+      "en": "rally station!"
+    },
+    {
+      "offset": "0x0C0CBF",
+      "addr": 789695,
+      "len": 17,
+      "en": "Word is...you can"
+    },
+    {
+      "offset": "0x0C0CD1",
+      "addr": 789713,
+      "len": 10,
+      "en": "get coin #"
+    },
+    {
+      "offset": "0x0C0CDE",
+      "addr": 789726,
+      "len": 3,
+      "en": " if"
+    },
+    {
+      "offset": "0x0C0CE3",
+      "addr": 789731,
+      "len": 16,
+      "en": "you win a Tetris"
+    },
+    {
+      "offset": "0x0C0CF4",
+      "addr": 789748,
+      "len": 16,
+      "en": "game at the post"
+    },
+    {
+      "offset": "0x0C0D06",
+      "addr": 789766,
+      "len": 7,
+      "en": "office."
+    },
+    {
+      "offset": "0x0C0D15",
+      "addr": 789781,
+      "len": 17,
+      "en": "Word is...you can"
+    },
+    {
+      "offset": "0x0C0D27",
+      "addr": 789799,
+      "len": 10,
+      "en": "get coin #"
+    },
+    {
+      "offset": "0x0C0D34",
+      "addr": 789812,
+      "len": 3,
+      "en": " if"
+    },
+    {
+      "offset": "0x0C0D39",
+      "addr": 789817,
+      "len": 16,
+      "en": "you win a Tetris"
+    },
+    {
+      "offset": "0x0C0D4A",
+      "addr": 789834,
+      "len": 17,
+      "en": "game at the power"
+    },
+    {
+      "offset": "0x0C0D5D",
+      "addr": 789853,
+      "len": 8,
+      "en": "station."
+    },
+    {
+      "offset": "0x0C0D6D",
+      "addr": 789869,
+      "len": 17,
+      "en": "Word is...you can"
+    },
+    {
+      "offset": "0x0C0D7F",
+      "addr": 789887,
+      "len": 10,
+      "en": "get coin #"
+    },
+    {
+      "offset": "0x0C0D8C",
+      "addr": 789900,
+      "len": 3,
+      "en": " if"
+    },
+    {
+      "offset": "0x0C0D91",
+      "addr": 789905,
+      "len": 16,
+      "en": "you win a Tetris"
+    },
+    {
+      "offset": "0x0C0DA2",
+      "addr": 789922,
+      "len": 11,
+      "en": "game at the"
+    },
+    {
+      "offset": "0x0C0DAF",
+      "addr": 789935,
+      "len": 7,
+      "en": "school."
+    },
+    {
+      "offset": "0x0C0DBE",
+      "addr": 789950,
+      "len": 16,
+      "en": "Here are some of"
+    },
+    {
+      "offset": "0x0C0DCF",
+      "addr": 789967,
+      "len": 9,
+      "en": "the color"
+    },
+    {
+      "offset": "0x0C0DDA",
+      "addr": 789978,
+      "len": 16,
+      "en": "combinations you"
+    },
+    {
+      "offset": "0x0C0DEB",
+      "addr": 789995,
+      "len": 11,
+      "en": "need to win"
+    },
+    {
+      "offset": "0x0C0DF8",
+      "addr": 790008,
+      "len": 13,
+      "en": "Signal Tetris"
+    },
+    {
+      "offset": "0x0C0E06",
+      "addr": 790022,
+      "len": 17,
+      "en": "at Hidden Island."
+    },
+    {
+      "offset": "0x0C0E23",
+      "addr": 790051,
+      "len": 9,
+      "en": "You can't"
+    },
+    {
+      "offset": "0x0C0E2D",
+      "addr": 790061,
+      "len": 16,
+      "en": "challenge anyone"
+    },
+    {
+      "offset": "0x0C0E3F",
+      "addr": 790079,
+      "len": 15,
+      "en": "to Tetris until"
+    },
+    {
+      "offset": "0x0C0E4F",
+      "addr": 790095,
+      "len": 16,
+      "en": "you have a coin."
+    },
+    {
+      "offset": "0x0C0E66",
+      "addr": 790118,
+      "len": 13,
+      "en": "If you lose a"
+    },
+    {
+      "offset": "0x0C0E74",
+      "addr": 790132,
+      "len": 13,
+      "en": "coin, go back"
+    },
+    {
+      "offset": "0x0C0E83",
+      "addr": 790147,
+      "len": 15,
+      "en": "where you found"
+    },
+    {
+      "offset": "0x0C0E93",
+      "addr": 790163,
+      "len": 15,
+      "en": "it and win that"
+    },
+    {
+      "offset": "0x0C0EA4",
+      "addr": 790180,
+      "len": 18,
+      "en": "Tetris game again."
+    },
+    {
+      "offset": "0x0C0EBD",
+      "addr": 790205,
+      "len": 18,
+      "en": "\"Knock\" on various"
+    },
+    {
+      "offset": "0x0C0ED0",
+      "addr": 790224,
+      "len": 18,
+      "en": "objects for clues!"
+    },
+    {
+      "offset": "0x0C0EE9",
+      "addr": 790249,
+      "len": 16,
+      "en": "It's a beautiful"
+    },
+    {
+      "offset": "0x0C0EFA",
+      "addr": 790266,
+      "len": 10,
+      "en": "day today!"
+    },
+    {
+      "offset": "0x0C0F06",
+      "addr": 790278,
+      "len": 13,
+      "en": "I'm so happy!"
+    },
+    {
+      "offset": "0x0C0F1A",
+      "addr": 790298,
+      "len": 18,
+      "en": "Make sure to visit"
+    },
+    {
+      "offset": "0x0C0F2D",
+      "addr": 790317,
+      "len": 17,
+      "en": "everyone's house."
+    },
+    {
+      "offset": "0x0C0F40",
+      "addr": 790336,
+      "len": 17,
+      "en": "You may find some"
+    },
+    {
+      "offset": "0x0C0F52",
+      "addr": 790354,
+      "len": 12,
+      "en": "hints there."
+    },
+    {
+      "offset": "0x0C0F65",
+      "addr": 790373,
+      "len": 16,
+      "en": "Remember you can"
+    },
+    {
+      "offset": "0x0C0F76",
+      "addr": 790390,
+      "len": 12,
+      "en": "knock on the"
+    },
+    {
+      "offset": "0x0C0F84",
+      "addr": 790404,
+      "len": 13,
+      "en": "manholes too."
+    },
+    {
+      "offset": "0x0C0F98",
+      "addr": 790424,
+      "len": 15,
+      "en": "Fulfill certain"
+    },
+    {
+      "offset": "0x0C0FA8",
+      "addr": 790440,
+      "len": 16,
+      "en": "conditions and a"
+    },
+    {
+      "offset": "0x0C0FBA",
+      "addr": 790458,
+      "len": 13,
+      "en": "hidden player"
+    },
+    {
+      "offset": "0x0C0FC8",
+      "addr": 790472,
+      "len": 17,
+      "en": "character becomes"
+    },
+    {
+      "offset": "0x0C0FDB",
+      "addr": 790491,
+      "len": 10,
+      "en": "available."
+    },
+    {
+      "offset": "0x0C0FEC",
+      "addr": 790508,
+      "len": 17,
+      "en": "Something special"
+    },
+    {
+      "offset": "0x0C0FFE",
+      "addr": 790526,
+      "len": 14,
+      "en": "happens if you"
+    },
+    {
+      "offset": "0x0C100E",
+      "addr": 790542,
+      "len": 9,
+      "en": "win Quest"
+    },
+    {
+      "offset": "0x0C1018",
+      "addr": 790552,
+      "len": 12,
+      "en": "Mode several"
+    },
+    {
+      "offset": "0x0C1026",
+      "addr": 790566,
+      "len": 6,
+      "en": "times."
+    },
+    {
+      "offset": "0x0C1034",
+      "addr": 790580,
+      "len": 14,
+      "en": "The number you"
+    },
+    {
+      "offset": "0x0C1043",
+      "addr": 790595,
+      "len": 17,
+      "en": "have dialed is no"
+    },
+    {
+      "offset": "0x0C1056",
+      "addr": 790614,
+      "len": 18,
+      "en": "longer in service."
+    },
+    {
+      "offset": "0x0C1070",
+      "addr": 790640,
+      "len": 13,
+      "en": "Here's a tip!"
+    },
+    {
+      "offset": "0x0C107E",
+      "addr": 790654,
+      "len": 16,
+      "en": "Knock on objects"
+    },
+    {
+      "offset": "0x0C1090",
+      "addr": 790672,
+      "len": 18,
+      "en": "in town to collect"
+    },
+    {
+      "offset": "0x0C10A3",
+      "addr": 790691,
+      "len": 8,
+      "en": "valuable"
+    },
+    {
+      "offset": "0x0C10AD",
+      "addr": 790701,
+      "len": 12,
+      "en": "information."
+    },
+    {
+      "offset": "0x0C10C1",
+      "addr": 790721,
+      "len": 15,
+      "en": "The location of"
+    },
+    {
+      "offset": "0x0C10D2",
+      "addr": 790738,
+      "len": 18,
+      "en": "coins can be found"
+    },
+    {
+      "offset": "0x0C10E5",
+      "addr": 790757,
+      "len": 13,
+      "en": "at City Hall."
+    },
+    {
+      "offset": "0x0C10FA",
+      "addr": 790778,
+      "len": 18,
+      "en": "Magical Tetris Tip"
+    },
+    {
+      "offset": "0x0C110F",
+      "addr": 790799,
+      "len": 7,
+      "en": "Line up"
+    },
+    {
+      "offset": "0x0C1117",
+      "addr": 790807,
+      "len": 10,
+      "en": "the pieces"
+    },
+    {
+      "offset": "0x0C1123",
+      "addr": 790819,
+      "len": 11,
+      "en": "so that two"
+    },
+    {
+      "offset": "0x0C112F",
+      "addr": 790831,
+      "len": 14,
+      "en": "vertical lines"
+    },
+    {
+      "offset": "0x0C113F",
+      "addr": 790847,
+      "len": 14,
+      "en": "are left open."
+    },
+    {
+      "offset": "0x0C1155",
+      "addr": 790869,
+      "len": 14,
+      "en": "Clear multiple"
+    },
+    {
+      "offset": "0x0C1164",
+      "addr": 790884,
+      "len": 15,
+      "en": "lines one right"
+    },
+    {
+      "offset": "0x0C1175",
+      "addr": 790901,
+      "len": 16,
+      "en": "after the other!"
+    },
+    {
+      "offset": "0x0C118C",
+      "addr": 790924,
+      "len": 18,
+      "en": "Magical Tetris Tip"
+    },
+    {
+      "offset": "0x0C119F",
+      "addr": 790943,
+      "len": 14,
+      "en": "Clear multiple"
+    },
+    {
+      "offset": "0x0C11AF",
+      "addr": 790959,
+      "len": 15,
+      "en": "lines one right"
+    },
+    {
+      "offset": "0x0C11BF",
+      "addr": 790975,
+      "len": 15,
+      "en": "after the other"
+    },
+    {
+      "offset": "0x0C11D0",
+      "addr": 790992,
+      "len": 10,
+      "en": "to achieve"
+    },
+    {
+      "offset": "0x0C11DB",
+      "addr": 791003,
+      "len": 13,
+      "en": "a high score!"
+    },
+    {
+      "offset": "0x0C11EF",
+      "addr": 791023,
+      "len": 17,
+      "en": "The game will not"
+    },
+    {
+      "offset": "0x0C1201",
+      "addr": 791041,
+      "len": 3,
+      "en": "end"
+    },
+    {
+      "offset": "0x0C1206",
+      "addr": 791046,
+      "len": 14,
+      "en": "until you turn"
+    },
+    {
+      "offset": "0x0C1216",
+      "addr": 791062,
+      "len": 16,
+      "en": "your coins in at"
+    },
+    {
+      "offset": "0x0C1227",
+      "addr": 791079,
+      "len": 18,
+      "en": "the rally station."
+    },
+    {
+      "offset": "0x0C1240",
+      "addr": 791104,
+      "len": 12,
+      "en": "Have you got"
+    },
+    {
+      "offset": "0x0C124D",
+      "addr": 791117,
+      "len": 17,
+      "en": "better at Tetris?"
+    },
+    {
+      "offset": "0x0C1265",
+      "addr": 791141,
+      "len": 16,
+      "en": "Just between you"
+    },
+    {
+      "offset": "0x0C1276",
+      "addr": 791158,
+      "len": 15,
+      "en": "and me, I heard"
+    },
+    {
+      "offset": "0x0C1287",
+      "addr": 791175,
+      "len": 16,
+      "en": "that either Wolf"
+    },
+    {
+      "offset": "0x0C1298",
+      "addr": 791192,
+      "len": 13,
+      "en": "or Weasel has"
+    },
+    {
+      "offset": "0x0C12A7",
+      "addr": 791207,
+      "len": 6,
+      "en": "coin #"
+    },
+    {
+      "offset": "0x0C12B8",
+      "addr": 791224,
+      "len": 16,
+      "en": "Word is...either"
+    },
+    {
+      "offset": "0x0C12CA",
+      "addr": 791242,
+      "len": 18,
+      "en": "Horace Horsecollar"
+    },
+    {
+      "offset": "0x0C12DD",
+      "addr": 791261,
+      "len": 17,
+      "en": "or Clarabelle Cow"
+    },
+    {
+      "offset": "0x0C12F0",
+      "addr": 791280,
+      "len": 10,
+      "en": "has coin #"
+    },
+    {
+      "offset": "0x0C1305",
+      "addr": 791301,
+      "len": 17,
+      "en": "Word is...someone"
+    },
+    {
+      "offset": "0x0C1317",
+      "addr": 791319,
+      "len": 14,
+      "en": "dropped coin #"
+    },
+    {
+      "offset": "0x0C132A",
+      "addr": 791338,
+      "len": 14,
+      "en": "into a manhole"
+    },
+    {
+      "offset": "0x0C1339",
+      "addr": 791353,
+      "len": 10,
+      "en": "somewhere."
+    },
+    {
+      "offset": "0x0C134A",
+      "addr": 791370,
+      "len": 16,
+      "en": "Here are some of"
+    },
+    {
+      "offset": "0x0C135B",
+      "addr": 791387,
+      "len": 9,
+      "en": "the color"
+    },
+    {
+      "offset": "0x0C1366",
+      "addr": 791398,
+      "len": 16,
+      "en": "combinations you"
+    },
+    {
+      "offset": "0x0C1377",
+      "addr": 791415,
+      "len": 11,
+      "en": "need to win"
+    },
+    {
+      "offset": "0x0C1384",
+      "addr": 791428,
+      "len": 16,
+      "en": "Signal Tetris at"
+    },
+    {
+      "offset": "0x0C1395",
+      "addr": 791445,
+      "len": 14,
+      "en": "Hidden Island."
+    },
+    {
+      "offset": "0x0C13AF",
+      "addr": 791471,
+      "len": 16,
+      "en": "Word is...a coin"
+    },
+    {
+      "offset": "0x0C13C0",
+      "addr": 791488,
+      "len": 12,
+      "en": "called \"Free"
+    },
+    {
+      "offset": "0x0C13CE",
+      "addr": 791502,
+      "len": 17,
+      "en": "Coin\" can be used"
+    },
+    {
+      "offset": "0x0C13E0",
+      "addr": 791520,
+      "len": 15,
+      "en": "in place of any"
+    },
+    {
+      "offset": "0x0C13F1",
+      "addr": 791537,
+      "len": 14,
+      "en": "numbered coin."
+    },
+    {
+      "offset": "0x0C1406",
+      "addr": 791558,
+      "len": 10,
+      "en": "Hi! It's a"
+    },
+    {
+      "offset": "0x0C1411",
+      "addr": 791569,
+      "len": 14,
+      "en": "beautiful day,"
+    },
+    {
+      "offset": "0x0C1421",
+      "addr": 791585,
+      "len": 9,
+      "en": "isn't it?"
+    },
+    {
+      "offset": "0x0C1431",
+      "addr": 791601,
+      "len": 12,
+      "en": "Hello there!"
+    },
+    {
+      "offset": "0x0C1444",
+      "addr": 791620,
+      "len": 17,
+      "en": "I heard that this"
+    },
+    {
+      "offset": "0x0C1456",
+      "addr": 791638,
+      "len": 13,
+      "en": "year's winner"
+    },
+    {
+      "offset": "0x0C1465",
+      "addr": 791653,
+      "len": 16,
+      "en": "would be awarded"
+    },
+    {
+      "offset": "0x0C1476",
+      "addr": 791670,
+      "len": 15,
+      "en": "the Mayor for a"
+    },
+    {
+      "offset": "0x0C1487",
+      "addr": 791687,
+      "len": 13,
+      "en": "Day position."
+    },
+    {
+      "offset": "0x0C14AB",
+      "addr": 791723,
+      "len": 16,
+      "en": "You should hurry"
+    },
+    {
+      "offset": "0x0C14BC",
+      "addr": 791740,
+      "len": 2,
+      "en": "or"
+    },
+    {
+      "offset": "0x0C14C0",
+      "addr": 791744,
+      "len": 15,
+      "en": "the others will"
+    },
+    {
+      "offset": "0x0C14D0",
+      "addr": 791760,
+      "len": 9,
+      "en": "beat you!"
+    },
+    {
+      "offset": "0x0C14E0",
+      "addr": 791776,
+      "len": 16,
+      "en": "Hello! Would you"
+    },
+    {
+      "offset": "0x0C14F1",
+      "addr": 791793,
+      "len": 15,
+      "en": "like to try our"
+    },
+    {
+      "offset": "0x0C1502",
+      "addr": 791810,
+      "len": 14,
+      "en": "special Target"
+    },
+    {
+      "offset": "0x0C1511",
+      "addr": 791825,
+      "len": 12,
+      "en": "Tetris game?"
+    },
+    {
+      "offset": "0x0C1526",
+      "addr": 791846,
+      "len": 15,
+      "en": "Good! Then here"
+    },
+    {
+      "offset": "0x0C1536",
+      "addr": 791862,
+      "len": 14,
+      "en": "are the rules."
+    },
+    {
+      "offset": "0x0C1546",
+      "addr": 791878,
+      "len": 15,
+      "en": "The game is won"
+    },
+    {
+      "offset": "0x0C1557",
+      "addr": 791895,
+      "len": 18,
+      "en": "when you clear all"
+    },
+    {
+      "offset": "0x0C156A",
+      "addr": 791914,
+      "len": 17,
+      "en": "of the fire marks"
+    },
+    {
+      "offset": "0x0C157D",
+      "addr": 791933,
+      "len": 14,
+      "en": "on the screen."
+    },
+    {
+      "offset": "0x0C158C",
+      "addr": 791948,
+      "len": 16,
+      "en": "Now let's begin!"
+    },
+    {
+      "offset": "0x0C15A4",
+      "addr": 791972,
+      "len": 12,
+      "en": "False alarm!"
+    },
+    {
+      "offset": "0x0C15B1",
+      "addr": 791985,
+      "len": 14,
+      "en": "Maybe later..."
+    },
+    {
+      "offset": "0x0C15C6",
+      "addr": 792006,
+      "len": 16,
+      "en": "You put out that"
+    },
+    {
+      "offset": "0x0C15D7",
+      "addr": 792023,
+      "len": 16,
+      "en": "fire like a pro!"
+    },
+    {
+      "offset": "0x0C15E9",
+      "addr": 792041,
+      "len": 17,
+      "en": "Here's your coin!"
+    },
+    {
+      "offset": "0x0C1601",
+      "addr": 792065,
+      "len": 16,
+      "en": "Sorry, you lost!"
+    },
+    {
+      "offset": "0x0C1612",
+      "addr": 792082,
+      "len": 12,
+      "en": "Work hard to"
+    },
+    {
+      "offset": "0x0C1620",
+      "addr": 792096,
+      "len": 12,
+      "en": "improve your"
+    },
+    {
+      "offset": "0x0C162D",
+      "addr": 792109,
+      "len": 17,
+      "en": "skills and please"
+    },
+    {
+      "offset": "0x0C1640",
+      "addr": 792128,
+      "len": 10,
+      "en": "try again!"
+    },
+    {
+      "offset": "0x0C1652",
+      "addr": 792146,
+      "len": 17,
+      "en": "Would you like to"
+    },
+    {
+      "offset": "0x0C1664",
+      "addr": 792164,
+      "len": 17,
+      "en": "play our original"
+    },
+    {
+      "offset": "0x0C1677",
+      "addr": 792183,
+      "len": 15,
+      "en": "Towering Tetris"
+    },
+    {
+      "offset": "0x0C1687",
+      "addr": 792199,
+      "len": 5,
+      "en": "game?"
+    },
+    {
+      "offset": "0x0C1693",
+      "addr": 792211,
+      "len": 15,
+      "en": "All right! Here"
+    },
+    {
+      "offset": "0x0C16A3",
+      "addr": 792227,
+      "len": 14,
+      "en": "are the rules."
+    },
+    {
+      "offset": "0x0C16B3",
+      "addr": 792243,
+      "len": 17,
+      "en": "Clear lines until"
+    },
+    {
+      "offset": "0x0C16C5",
+      "addr": 792261,
+      "len": 13,
+      "en": "you clear the"
+    },
+    {
+      "offset": "0x0C16D4",
+      "addr": 792276,
+      "len": 18,
+      "en": "keyhole mark. Then"
+    },
+    {
+      "offset": "0x0C16E7",
+      "addr": 792295,
+      "len": 16,
+      "en": "the game is won."
+    },
+    {
+      "offset": "0x0C16F9",
+      "addr": 792313,
+      "len": 16,
+      "en": "Now let's start!"
+    },
+    {
+      "offset": "0x0C1711",
+      "addr": 792337,
+      "len": 18,
+      "en": "No? OK, I guess..."
+    },
+    {
+      "offset": "0x0C172A",
+      "addr": 792362,
+      "len": 13,
+      "en": "You're great!"
+    },
+    {
+      "offset": "0x0C1739",
+      "addr": 792377,
+      "len": 5,
+      "en": "I bet"
+    },
+    {
+      "offset": "0x0C173F",
+      "addr": 792383,
+      "len": 14,
+      "en": "I know who the"
+    },
+    {
+      "offset": "0x0C174F",
+      "addr": 792399,
+      "len": 14,
+      "en": "winner of this"
+    },
+    {
+      "offset": "0x0C175E",
+      "addr": 792414,
+      "len": 16,
+      "en": "year's Mayor for"
+    },
+    {
+      "offset": "0x0C1770",
+      "addr": 792432,
+      "len": 18,
+      "en": "a Day Contest will"
+    },
+    {
+      "offset": "0x0C1783",
+      "addr": 792451,
+      "len": 5,
+      "en": "be..."
+    },
+    {
+      "offset": "0x0C178E",
+      "addr": 792462,
+      "len": 15,
+      "en": "And here's your"
+    },
+    {
+      "offset": "0x0C179E",
+      "addr": 792478,
+      "len": 5,
+      "en": "coin!"
+    },
+    {
+      "offset": "0x0C17AA",
+      "addr": 792490,
+      "len": 16,
+      "en": "Sorry, you lost!"
+    },
+    {
+      "offset": "0x0C17BB",
+      "addr": 792507,
+      "len": 12,
+      "en": "Work hard to"
+    },
+    {
+      "offset": "0x0C17C9",
+      "addr": 792521,
+      "len": 12,
+      "en": "improve your"
+    },
+    {
+      "offset": "0x0C17D6",
+      "addr": 792534,
+      "len": 17,
+      "en": "skills and please"
+    },
+    {
+      "offset": "0x0C17E9",
+      "addr": 792553,
+      "len": 10,
+      "en": "try again!"
+    },
+    {
+      "offset": "0x0C17FB",
+      "addr": 792571,
+      "len": 13,
+      "en": "You must love"
+    },
+    {
+      "offset": "0x0C1809",
+      "addr": 792585,
+      "len": 16,
+      "en": "studying to come"
+    },
+    {
+      "offset": "0x0C181B",
+      "addr": 792603,
+      "len": 12,
+      "en": "to school on"
+    },
+    {
+      "offset": "0x0C1828",
+      "addr": 792616,
+      "len": 10,
+      "en": "a holiday."
+    },
+    {
+      "offset": "0x0C1834",
+      "addr": 792628,
+      "len": 16,
+      "en": "Challenge Tetris"
+    },
+    {
+      "offset": "0x0C1845",
+      "addr": 792645,
+      "len": 9,
+      "en": "should be"
+    },
+    {
+      "offset": "0x0C1850",
+      "addr": 792656,
+      "len": 17,
+      "en": "just the game for"
+    },
+    {
+      "offset": "0x0C1862",
+      "addr": 792674,
+      "len": 13,
+      "en": "a hard worker"
+    },
+    {
+      "offset": "0x0C1871",
+      "addr": 792689,
+      "len": 9,
+      "en": "like you."
+    },
+    {
+      "offset": "0x0C187C",
+      "addr": 792700,
+      "len": 15,
+      "en": "Pass this exam,"
+    },
+    {
+      "offset": "0x0C188C",
+      "addr": 792716,
+      "len": 17,
+      "en": "and I'll give you"
+    },
+    {
+      "offset": "0x0C189F",
+      "addr": 792735,
+      "len": 17,
+      "en": "a coin. Would you"
+    },
+    {
+      "offset": "0x0C18B1",
+      "addr": 792753,
+      "len": 12,
+      "en": "like to try?"
+    },
+    {
+      "offset": "0x0C18C6",
+      "addr": 792774,
+      "len": 14,
+      "en": "OK here's your"
+    },
+    {
+      "offset": "0x0C18D5",
+      "addr": 792789,
+      "len": 16,
+      "en": "challenge: score"
+    },
+    {
+      "offset": "0x0C18EA",
+      "addr": 792810,
+      "len": 9,
+      "en": " pts. and"
+    },
+    {
+      "offset": "0x0C18F4",
+      "addr": 792820,
+      "len": 6,
+      "en": "clear "
+    },
+    {
+      "offset": "0x0C18FD",
+      "addr": 792829,
+      "len": 9,
+      "en": " lines or"
+    },
+    {
+      "offset": "0x0C1908",
+      "addr": 792840,
+      "len": 16,
+      "en": "more within the "
+    },
+    {
+      "offset": "0x0C1919",
+      "addr": 792857,
+      "len": 11,
+      "en": "time limit!"
+    },
+    {
+      "offset": "0x0C1926",
+      "addr": 792870,
+      "len": 12,
+      "en": "Let's start!"
+    },
+    {
+      "offset": "0x0C193B",
+      "addr": 792891,
+      "len": 17,
+      "en": "So I guess you're"
+    },
+    {
+      "offset": "0x0C194D",
+      "addr": 792909,
+      "len": 15,
+      "en": "not such a hard"
+    },
+    {
+      "offset": "0x0C195E",
+      "addr": 792926,
+      "len": 17,
+      "en": "worker after all!"
+    },
+    {
+      "offset": "0x0C1976",
+      "addr": 792950,
+      "len": 16,
+      "en": "Congratulations!"
+    },
+    {
+      "offset": "0x0C1987",
+      "addr": 792967,
+      "len": 17,
+      "en": "You've passed the"
+    },
+    {
+      "offset": "0x0C199A",
+      "addr": 792986,
+      "len": 5,
+      "en": "exam!"
+    },
+    {
+      "offset": "0x0C19A0",
+      "addr": 792992,
+      "len": 17,
+      "en": "Here's your coin!"
+    },
+    {
+      "offset": "0x0C19B8",
+      "addr": 793016,
+      "len": 16,
+      "en": "Sorry, you lost!"
+    },
+    {
+      "offset": "0x0C19C9",
+      "addr": 793033,
+      "len": 12,
+      "en": "Work hard to"
+    },
+    {
+      "offset": "0x0C19D7",
+      "addr": 793047,
+      "len": 12,
+      "en": "improve your"
+    },
+    {
+      "offset": "0x0C19E4",
+      "addr": 793060,
+      "len": 17,
+      "en": "skills and please"
+    },
+    {
+      "offset": "0x0C19F7",
+      "addr": 793079,
+      "len": 10,
+      "en": "try again!"
+    },
+    {
+      "offset": "0x0C1A07",
+      "addr": 793095,
+      "len": 17,
+      "en": "Clear lines until"
+    },
+    {
+      "offset": "0x0C1A19",
+      "addr": 793113,
+      "len": 13,
+      "en": "you clear the"
+    },
+    {
+      "offset": "0x0C1A28",
+      "addr": 793128,
+      "len": 13,
+      "en": "keyhole mark."
+    },
+    {
+      "offset": "0x0C1A36",
+      "addr": 793142,
+      "len": 11,
+      "en": "Understand?"
+    },
+    {
+      "offset": "0x0C1A43",
+      "addr": 793155,
+      "len": 12,
+      "en": "OK let's go!"
+    },
+    {
+      "offset": "0x0C1A55",
+      "addr": 793173,
+      "len": 16,
+      "en": "OK! I've got all"
+    },
+    {
+      "offset": "0x0C1A66",
+      "addr": 793190,
+      "len": 16,
+      "en": "the coins! Let's"
+    },
+    {
+      "offset": "0x0C1A78",
+      "addr": 793208,
+      "len": 15,
+      "en": "go to the rally"
+    },
+    {
+      "offset": "0x0C1A88",
+      "addr": 793224,
+      "len": 8,
+      "en": "station!"
+    },
+    {
+      "offset": "0x0C1A96",
+      "addr": 793238,
+      "len": 13,
+      "en": "Golly! That's"
+    },
+    {
+      "offset": "0x0C1AA4",
+      "addr": 793252,
+      "len": 17,
+      "en": "every coin! Guess"
+    },
+    {
+      "offset": "0x0C1AB7",
+      "addr": 793271,
+      "len": 17,
+      "en": "I'll head on over"
+    },
+    {
+      "offset": "0x0C1AC9",
+      "addr": 793289,
+      "len": 12,
+      "en": "to the rally"
+    },
+    {
+      "offset": "0x0C1AD7",
+      "addr": 793303,
+      "len": 12,
+      "en": "station now!"
+    },
+    {
+      "offset": "0x0C1AEA",
+      "addr": 793322,
+      "len": 16,
+      "en": "Oh no! You lost!"
+    },
+    {
+      "offset": "0x0C1AFB",
+      "addr": 793339,
+      "len": 14,
+      "en": "Keep trying to"
+    },
+    {
+      "offset": "0x0C1B0B",
+      "addr": 793355,
+      "len": 12,
+      "en": "improve your"
+    },
+    {
+      "offset": "0x0C1B18",
+      "addr": 793368,
+      "len": 16,
+      "en": "Tetris skill and"
+    },
+    {
+      "offset": "0x0C1B2A",
+      "addr": 793386,
+      "len": 17,
+      "en": "please try again!"
+    },
+    {
+      "offset": "0x0C1B42",
+      "addr": 793410,
+      "len": 16,
+      "en": "Sorry, you lost!"
+    },
+    {
+      "offset": "0x0C1B53",
+      "addr": 793427,
+      "len": 12,
+      "en": "Work hard to"
+    },
+    {
+      "offset": "0x0C1B61",
+      "addr": 793441,
+      "len": 12,
+      "en": "improve your"
+    },
+    {
+      "offset": "0x0C1B6E",
+      "addr": 793454,
+      "len": 17,
+      "en": "skills and please"
+    },
+    {
+      "offset": "0x0C1B81",
+      "addr": 793473,
+      "len": 10,
+      "en": "try again!"
+    },
+    {
+      "offset": "0x0C1B93",
+      "addr": 793491,
+      "len": 16,
+      "en": "Congratulations!"
+    },
+    {
+      "offset": "0x0C1BA4",
+      "addr": 793508,
+      "len": 11,
+      "en": "You've won!"
+    },
+    {
+      "offset": "0x0C1BB1",
+      "addr": 793521,
+      "len": 18,
+      "en": "The coin is yours."
+    },
+    {
+      "offset": "0x0C1BCA",
+      "addr": 793546,
+      "len": 16,
+      "en": "Sorry, you lost!"
+    },
+    {
+      "offset": "0x0C1BDB",
+      "addr": 793563,
+      "len": 12,
+      "en": "Work hard to"
+    },
+    {
+      "offset": "0x0C1BE9",
+      "addr": 793577,
+      "len": 12,
+      "en": "improve your"
+    },
+    {
+      "offset": "0x0C1BF6",
+      "addr": 793590,
+      "len": 17,
+      "en": "skills and please"
+    },
+    {
+      "offset": "0x0C1C09",
+      "addr": 793609,
+      "len": 10,
+      "en": "try again!"
+    },
+    {
+      "offset": "0x0C1C1F",
+      "addr": 793631,
+      "len": 10,
+      "en": "has coin #"
+    },
+    {
+      "offset": "0x0C1C34",
+      "addr": 793652,
+      "len": 16,
+      "en": "Look! The first "
+    },
+    {
+      "offset": "0x0C1C45",
+      "addr": 793669,
+      "len": 14,
+      "en": "contestant has"
+    },
+    {
+      "offset": "0x0C1C55",
+      "addr": 793685,
+      "len": 9,
+      "en": "returned!"
+    },
+    {
+      "offset": "0x0C1C6A",
+      "addr": 793706,
+      "len": 11,
+      "en": "has entered"
+    },
+    {
+      "offset": "0x0C1C77",
+      "addr": 793719,
+      "len": 18,
+      "en": "the station first!"
+    },
+    {
+      "offset": "0x0C1C93",
+      "addr": 793747,
+      "len": 10,
+      "en": "The Tetris"
+    },
+    {
+      "offset": "0x0C1C9E",
+      "addr": 793758,
+      "len": 17,
+      "en": "champion, the one"
+    },
+    {
+      "offset": "0x0C1CDD",
+      "addr": 793821,
+      "len": 16,
+      "en": "who won the most"
+    },
+    {
+      "offset": "0x0C1CEE",
+      "addr": 793838,
+      "len": 16,
+      "en": "Tetris games and"
+    },
+    {
+      "offset": "0x0C1D00",
+      "addr": 793856,
+      "len": 15,
+      "en": "collected coins"
+    },
+    {
+      "offset": "0x0C1D10",
+      "addr": 793872,
+      "len": 11,
+      "en": "faster than"
+    },
+    {
+      "offset": "0x0C1D1D",
+      "addr": 793885,
+      "len": 17,
+      "en": "anybody else, has"
+    },
+    {
+      "offset": "0x0C1D2F",
+      "addr": 793903,
+      "len": 16,
+      "en": "been determined!"
+    },
+    {
+      "offset": "0x0C1D46",
+      "addr": 793926,
+      "len": 17,
+      "en": "Attention please!"
+    },
+    {
+      "offset": "0x0C1D58",
+      "addr": 793944,
+      "len": 17,
+      "en": "The champion this"
+    },
+    {
+      "offset": "0x0C1D6B",
+      "addr": 793963,
+      "len": 8,
+      "en": "year is "
+    },
+    {
+      "offset": "0x0C1D7A",
+      "addr": 793978,
+      "len": 16,
+      "en": "Congratulations!"
+    },
+    {
+      "offset": "0x0C1D8C",
+      "addr": 793996,
+      "len": 16,
+      "en": "The new champion"
+    },
+    {
+      "offset": "0x0C1DA2",
+      "addr": 794018,
+      "len": 16,
+      "en": "Mayor for a Day!"
+    },
+    {
+      "offset": "0x0C1DB3",
+      "addr": 794035,
+      "len": 16,
+      "en": "Congratulations!"
+    },
+    {
+      "offset": "0x0C1DC5",
+      "addr": 794053,
+      "len": 8,
+      "en": "You win!"
+    },
+    {
+      "offset": "0x0C1DD4",
+      "addr": 794068,
+      "len": 5,
+      "en": "Ready"
+    },
+    {
+      "offset": "0x0C1DE0",
+      "addr": 794080,
+      "len": 3,
+      "en": "Set"
+    },
+    {
+      "offset": "0x0C1DEA",
+      "addr": 794090,
+      "len": 3,
+      "en": "Go!"
+    },
+    {
+      "offset": "0x0C1DF5",
+      "addr": 794101,
+      "len": 16,
+      "en": "OK! I've got all"
+    },
+    {
+      "offset": "0x0C1E06",
+      "addr": 794118,
+      "len": 16,
+      "en": "the coins! Let's"
+    },
+    {
+      "offset": "0x0C1E18",
+      "addr": 794136,
+      "len": 15,
+      "en": "go to the rally"
+    },
+    {
+      "offset": "0x0C1E28",
+      "addr": 794152,
+      "len": 8,
+      "en": "station!"
+    },
+    {
+      "offset": "0x0C1E34",
+      "addr": 794164,
+      "len": 13,
+      "en": "Golly! That's"
+    },
+    {
+      "offset": "0x0C1E42",
+      "addr": 794178,
+      "len": 17,
+      "en": "every coin! Guess"
+    },
+    {
+      "offset": "0x0C1E55",
+      "addr": 794197,
+      "len": 17,
+      "en": "I'll head on over"
+    },
+    {
+      "offset": "0x0C1E67",
+      "addr": 794215,
+      "len": 12,
+      "en": "to the rally"
+    },
+    {
+      "offset": "0x0C1E75",
+      "addr": 794229,
+      "len": 12,
+      "en": "station now!"
+    },
+    {
+      "offset": "0x0C1E87",
+      "addr": 794247,
+      "len": 15,
+      "en": "There's a memo."
+    },
+    {
+      "offset": "0x0C1E9D",
+      "addr": 794269,
+      "len": 16,
+      "en": "You win the game"
+    },
+    {
+      "offset": "0x0C1EAE",
+      "addr": 794286,
+      "len": 14,
+      "en": "when you clear"
+    },
+    {
+      "offset": "0x0C1EBE",
+      "addr": 794302,
+      "len": 13,
+      "en": "all the acorn"
+    },
+    {
+      "offset": "0x0C1ECC",
+      "addr": 794316,
+      "len": 12,
+      "en": "marks on the"
+    },
+    {
+      "offset": "0x0C1EDA",
+      "addr": 794330,
+      "len": 13,
+      "en": "screen. Let's"
+    },
+    {
+      "offset": "0x0C1EE8",
+      "addr": 794344,
+      "len": 12,
+      "en": "get started!"
+    },
+    {
+      "offset": "0x0C1EFB",
+      "addr": 794363,
+      "len": 14,
+      "en": "Du hast leider"
+    },
+    {
+      "offset": "0x0C1F0A",
+      "addr": 794378,
+      "len": 9,
+      "en": "verloren!"
+    },
+    {
+      "offset": "0x0C1F15",
+      "addr": 794389,
+      "len": 15,
+      "en": "Trainiere deine"
+    },
+    {
+      "offset": "0x0C1F25",
+      "addr": 794405,
+      "len": 16,
+      "en": "Geschicklichkeit"
+    },
+    {
+      "offset": "0x0C1F37",
+      "addr": 794423,
+      "len": 15,
+      "en": "und versuche es"
+    },
+    {
+      "offset": "0x0C1F47",
+      "addr": 794439,
+      "len": 12,
+      "en": "noch einmal!"
+    }
+  ]
+}

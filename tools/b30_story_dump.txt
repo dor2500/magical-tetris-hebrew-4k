@@ -1,0 +1,545 @@
+0x0C0005 (B30:4005, len=17): Good job! But I'm
+0x0C0017 (B30:4017, len=13): afraid Horace
+0x0C0026 (B30:4026, len=15): Horsecollar has
+0x0C0036 (B30:4036, len=17): the coin! Sorry!
+
+0x0C004E (B30:404E, len=17): Hmm... which coin
+0x0C0061 (B30:4061, len=14): should I take?
+0x0C007C (B30:407C, len=17): Hmm... which coin
+0x0C008F (B30:408F, len=14): should I take?
+0x0C00AA (B30:40AA, len=17): Hmm... which coin
+0x0C00BD (B30:40BD, len=14): should I take?
+0x0C00D8 (B30:40D8, len=17): Hmm... which coin
+0x0C00EB (B30:40EB, len=14): should I take?
+0x0C0106 (B30:4106, len=13): Which coin do
+0x0C0115 (B30:4115, len=9): you want?
+0x0C012B (B30:412B, len=10): You've got
+0x0C0136 (B30:4136, len=6): coin #
+0x0C014B (B30:414B, len=8): You lost
+0x0C0154 (B30:4154, len=6): coin #
+0x0C0166 (B30:4166, len=8): You lost
+0x0C016F (B30:416F, len=6): coin #
+0x0C0181 (B30:4181, len=8): You lost
+0x0C018A (B30:418A, len=6): coin #
+0x0C019C (B30:419C, len=8): You lost
+0x0C01A5 (B30:41A5, len=6): coin #
+0x0C01B7 (B30:41B7, len=8): You lost
+0x0C01C0 (B30:41C0, len=6): coin #
+0x0C01D1 (B30:41D1, len=17): Oops, you have no
+0x0C01E3 (B30:41E3, len=6): coins.
+0x0C01EB (B30:41EB, len=12): I can't play
+0x0C01F8 (B30:41F8, len=14): with you until
+0x0C0208 (B30:4208, len=17): you have a coin!
+
+0x0C021F (B30:421F, len=15): Oh, you have no
+0x0C022F (B30:422F, len=15): coins with you.
+0x0C0240 (B30:4240, len=12): I can't play
+0x0C024D (B30:424D, len=14): with you yet!
+
+0x0C0261 (B30:4261, len=14): You don't have
+0x0C0270 (B30:4270, len=10): any coins.
+0x0C027C (B30:427C, len=13): That means we
+0x0C028A (B30:428A, len=16): can't play yet!
+
+0x0C02A0 (B30:42A0, len=15): Sorry, we can't
+0x0C02B0 (B30:42B0, len=14): play until you
+0x0C02C0 (B30:42C0, len=13): have a coin.
+
+0x0C02D3 (B30:42D3, len=17): Do not disturb me
+0x0C02E5 (B30:42E5, len=17): unless you have a
+0x0C02F8 (B30:42F8, len=6): coin!
+
+0x0C0304 (B30:4304, len=9): Hi there!
+0x0C030F (B30:430F, len=18): Beautiful weather,
+0x0C0322 (B30:4322, len=10): isn't it?
+
+0x0C0332 (B30:4332, len=9): Hi there!
+0x0C033D (B30:433D, len=16): It's a marvelous
+0x0C034E (B30:434E, len=5): day!
+
+0x0C0359 (B30:4359, len=14): How many coins
+0x0C0368 (B30:4368, len=11): do you have
+0x0C0375 (B30:4375, len=8): so far?
+
+0x0C0383 (B30:4383, len=9): Hi there!
+0x0C038D (B30:438D, len=15): We meet again!
+
+0x0C03A2 (B30:43A2, len=17): Ha! I'm the best!
+0x0C03B4 (B30:43B4, len=18): I'm going to win!
+
+0x0C03CD (B30:43CD, len=18): Oops! I don't need
+0x0C03E0 (B30:43E0, len=11): this coin!
+
+0x0C03F2 (B30:43F2, len=14): Oh no! I don't
+0x0C0401 (B30:4401, len=16): need this coin!
+
+0x0C0418 (B30:4418, len=12): I don't need
+0x0C0425 (B30:4425, len=11): this coin!
+
+0x0C0437 (B30:4437, len=17): I don't need this
+0x0C0449 (B30:4449, len=6): coin!
+
+0x0C0456 (B30:4456, len=17): Hey! I don't want
+0x0C0468 (B30:4468, len=11): this coin!
+
+0x0C0479 (B30:4479, len=10): Welcome to
+0x0C0484 (B30:4484, len=14): Tetris Square!
+0x0C0494 (B30:4494, len=17): Would you like to
+0x0C04A6 (B30:44A6, len=14): play Challenge
+0x0C04B6 (B30:44B6, len=14): Tetris? If you
+0x0C04C5 (B30:44C5, len=13): win, you will
+0x0C04D4 (B30:44D4, len=11): get a coin!
+0x0C04E1 (B30:44E1, len=14): Give it a try?
+0x0C04F6 (B30:44F6, len=6): YES NO
+0x0C0503 (B30:4503, len=13): The rules are
+0x0C0511 (B30:4511, len=7): simple!
+0x0C051A (B30:451A, len=5): Score
+0x0C0523 (B30:4523, len=7):  points
+0x0C052C (B30:452C, len=14): or more within
+0x0C053B (B30:453B, len=15): the time limit.
+0x0C054C (B30:454C, len=17): The time limit is
+0x0C0561 (B30:4561, len=7): . Score
+0x0C056D (B30:456D, len=7):  points
+0x0C0575 (B30:4575, len=16): within the time 
+0x0C0587 (B30:4587, len=17): limit. Let's go!
+
+0x0C059E (B30:459E, len=12): Magnificent!
+0x0C05AB (B30:45AB, len=11): You've won!
+0x0C05B8 (B30:45B8, len=17): Keep up the great
+0x0C05CA (B30:45CA, len=16): work and improve
+0x0C05DC (B30:45DC, len=18): your Tetris skill.
+0x0C05EF (B30:45EF, len=18): Here's your coin.
+
+0x0C0607 (B30:4607, len=16): Sorry, you lost!
+0x0C0618 (B30:4618, len=15): Keep trying and
+0x0C0629 (B30:4629, len=19): please play again!
+
+0x0C0642 (B30:4642, len=14): Everybody, try
+0x0C0651 (B30:4651, len=11): your best!
+
+0x0C0662 (B30:4662, len=13): Thank you for
+0x0C0670 (B30:4670, len=14): using our bus.
+0x0C0680 (B30:4680, len=14): If you win our
+0x0C068F (B30:468F, len=14): special Signal
+0x0C069F (B30:469F, len=18): Tetris game, we'll
+0x0C06B2 (B30:46B2, len=16): give you a coin!
+0x0C06C4 (B30:46C4, len=17): Would you like to
+0x0C06D6 (B30:46D6, len=4): try?
+0x0C06E0 (B30:46E0, len=6): YES NO
+0x0C06ED (B30:46ED, len=15): OK here are the
+0x0C06FD (B30:46FD, len=6): rules.
+0x0C0705 (B30:4705, len=11): Turn all of
+0x0C0711 (B30:4711, len=11): the signals
+0x0C071E (B30:471E, len=16): on the bottom of
+0x0C072F (B30:472F, len=16): the screen blue.
+0x0C0741 (B30:4741, len=13): Let's start!
+
+0x0C0755 (B30:4755, len=18): Oh that's too bad.
+0x0C0768 (B30:4768, len=17): Maybe next time.
+
+0x0C077F (B30:477F, len=16): Congratulations!
+0x0C0791 (B30:4791, len=10): Great job,
+0x0C07A2 (B30:47A2, len=13): Here's a coin
+0x0C07B0 (B30:47B0, len=8): for you!
+0x0C07C0 (B30:47C0, len=17): The Power Station
+0x0C07D2 (B30:47D2, len=16): is closed today.
+0x0C07E4 (B30:47E4, len=17): Feel free to play
+0x0C07F6 (B30:47F6, len=12): our original
+0x0C0804 (B30:4804, len=18): Target Tetris game
+0x0C0817 (B30:4817, len=12): if you like.
+0x0C0825 (B30:4825, len=17): Would you like to
+0x0C0837 (B30:4837, len=4): try?
+0x0C0841 (B30:4841, len=6): YES NO
+0x0C084E (B30:484E, len=13): The rules are
+0x0C085C (B30:485C, len=17): simple! Clear all
+0x0C086F (B30:486F, len=18): of the electricity
+0x0C0882 (B30:4882, len=15): marks scattered
+0x0C0893 (B30:4893, len=13): on the field.
+0x0C08A1 (B30:48A1, len=17): Now let's start!
+
+0x0C08B9 (B30:48B9, len=13): Come back any
+0x0C08C7 (B30:48C7, len=6): time.
+
+0x0C08D3 (B30:48D3, len=11): You've won!
+0x0C08E0 (B30:48E0, len=12): I'll have to
+0x0C08ED (B30:48ED, len=14): design an even
+0x0C08FD (B30:48FD, len=16): tougher one next
+0x0C090E (B30:490E, len=6): year!
+
+0x0C091A (B30:491A, len=14): We're off on a
+0x0C0929 (B30:4929, len=15): Tetris holiday.
+0x0C093A (B30:493A, len=14): Would you like
+0x0C0949 (B30:4949, len=10): to try our
+0x0C0955 (B30:4955, len=14): Signal Tetris?
+0x0C0964 (B30:4964, len=16): If you clear it,
+0x0C0976 (B30:4976, len=16): we'll give you a
+0x0C0987 (B30:4987, len=5): coin.
+0x0C098E (B30:498E, len=11): Interested?
+0x0C09A0 (B30:49A0, len=6): YES NO
+0x0C09AD (B30:49AD, len=15): The game is won
+0x0C09BD (B30:49BD, len=4): when
+0x0C09C3 (B30:49C3, len=18): the colors of your
+0x0C09D6 (B30:49D6, len=13): bottom signal
+0x0C09E5 (B30:49E5, len=16): match the colors
+0x0C09F6 (B30:49F6, len=14): in the sample.
+0x0C0A06 (B30:4A06, len=13): The sample is
+0x0C0A15 (B30:4A15, len=18): below your signal.
+0x0C0A2A (B30:4A2A, len=12): Let's start!
+0x0C0A3F (B30:4A3F, len=10): Not ready?
+0x0C0A4A (B30:4A4A, len=11): Too bad...
+
+0x0C0A5B (B30:4A5B, len=16): Congratulations!
+0x0C0A6D (B30:4A6D, len=18): You've cleared it!
+0x0C0A82 (B30:4A82, len=15): You have earned
+0x0C0A92 (B30:4A92, len=11): this coin.
+
+0x0C0AA3 (B30:4AA3, len=14): Welcome to the
+0x0C0AB2 (B30:4AB2, len=14): Hidden Island!
+0x0C0AC2 (B30:4AC2, len=15): Did you get all
+0x0C0AD2 (B30:4AD2, len=13): the hints you
+0x0C0AE1 (B30:4AE1, len=15): need to win the
+0x0C0AF1 (B30:4AF1, len=13): Signal Tetris
+0x0C0B00 (B30:4B00, len=12): game on this
+0x0C0B0D (B30:4B0D, len=7): island?
+0x0C0B1A (B30:4B1A, len=6): YES NO
+0x0C0B27 (B30:4B27, len=17): Good! Here're the
+0x0C0B39 (B30:4B39, len=6): rules!
+0x0C0B41 (B30:4B41, len=15): The game is won
+0x0C0B52 (B30:4B52, len=8): when you
+0x0C0B5B (B30:4B5B, len=16): match the colors
+0x0C0B6D (B30:4B6D, len=16): of the signal to
+0x0C0B7E (B30:4B7E, len=16): the hints you've
+0x0C0B90 (B30:4B90, len=9): gathered.
+0x0C0B9A (B30:4B9A, len=17): Now let's begin!
+
+0x0C0BB2 (B30:4BB2, len=16): Sorry, come back
+0x0C0BC4 (B30:4BC4, len=17): when you know all
+0x0C0BD6 (B30:4BD6, len=14): of the hints!
+
+0x0C0BE9 (B30:4BE9, len=16): Well, all right!
+0x0C0BFA (B30:4BFA, len=11): I got every
+0x0C0C07 (B30:4C07, len=15): coin!! Now it's
+0x0C0C17 (B30:4C17, len=16): off to the rally
+0x0C0C29 (B30:4C29, len=9): station!
+
+0x0C0C37 (B30:4C37, len=18): Yeah! I have every
+0x0C0C4A (B30:4C4A, len=16): coin! Now to get
+0x0C0C5C (B30:4C5C, len=12): to the rally
+0x0C0C69 (B30:4C69, len=10): station!!
+
+0x0C0C78 (B30:4C78, len=17): I win! I have all
+0x0C0C8A (B30:4C8A, len=15): the coins!! Now
+0x0C0C9B (B30:4C9B, len=14): to head to the
+0x0C0CAA (B30:4CAA, len=15): rally station!
+
+0x0C0CBF (B30:4CBF, len=17): Word is...you can
+0x0C0CD1 (B30:4CD1, len=10): get coin #
+0x0C0CE3 (B30:4CE3, len=16): you win a Tetris
+0x0C0CF4 (B30:4CF4, len=16): game at the post
+0x0C0D06 (B30:4D06, len=7): office.
+0x0C0D15 (B30:4D15, len=17): Word is...you can
+0x0C0D27 (B30:4D27, len=10): get coin #
+0x0C0D39 (B30:4D39, len=16): you win a Tetris
+0x0C0D4A (B30:4D4A, len=17): game at the power
+0x0C0D5D (B30:4D5D, len=8): station.
+0x0C0D6D (B30:4D6D, len=17): Word is...you can
+0x0C0D7F (B30:4D7F, len=10): get coin #
+0x0C0D91 (B30:4D91, len=16): you win a Tetris
+0x0C0DA2 (B30:4DA2, len=11): game at the
+0x0C0DAF (B30:4DAF, len=7): school.
+0x0C0DBE (B30:4DBE, len=16): Here are some of
+0x0C0DCF (B30:4DCF, len=9): the color
+0x0C0DDA (B30:4DDA, len=16): combinations you
+0x0C0DEB (B30:4DEB, len=11): need to win
+0x0C0DF8 (B30:4DF8, len=13): Signal Tetris
+0x0C0E06 (B30:4E06, len=17): at Hidden Island.
+0x0C0E23 (B30:4E23, len=9): You can't
+0x0C0E2D (B30:4E2D, len=16): challenge anyone
+0x0C0E3F (B30:4E3F, len=15): to Tetris until
+0x0C0E4F (B30:4E4F, len=17): you have a coin.
+
+0x0C0E66 (B30:4E66, len=13): If you lose a
+0x0C0E74 (B30:4E74, len=13): coin, go back
+0x0C0E83 (B30:4E83, len=15): where you found
+0x0C0E93 (B30:4E93, len=15): it and win that
+0x0C0EA4 (B30:4EA4, len=19): Tetris game again.
+
+0x0C0EBD (B30:4EBD, len=18): "Knock" on various
+0x0C0ED0 (B30:4ED0, len=19): objects for clues!
+
+0x0C0EE9 (B30:4EE9, len=16): It's a beautiful
+0x0C0EFA (B30:4EFA, len=10): day today!
+0x0C0F06 (B30:4F06, len=14): I'm so happy!
+
+0x0C0F1A (B30:4F1A, len=18): Make sure to visit
+0x0C0F2D (B30:4F2D, len=17): everyone's house.
+0x0C0F40 (B30:4F40, len=17): You may find some
+0x0C0F52 (B30:4F52, len=13): hints there.
+
+0x0C0F65 (B30:4F65, len=16): Remember you can
+0x0C0F76 (B30:4F76, len=12): knock on the
+0x0C0F84 (B30:4F84, len=14): manholes too.
+
+0x0C0F98 (B30:4F98, len=15): Fulfill certain
+0x0C0FA8 (B30:4FA8, len=16): conditions and a
+0x0C0FBA (B30:4FBA, len=13): hidden player
+0x0C0FC8 (B30:4FC8, len=17): character becomes
+0x0C0FDB (B30:4FDB, len=11): available.
+
+0x0C0FEC (B30:4FEC, len=17): Something special
+0x0C0FFE (B30:4FFE, len=14): happens if you
+0x0C100E (B30:500E, len=9): win Quest
+0x0C1018 (B30:5018, len=12): Mode several
+0x0C1026 (B30:5026, len=6): times.
+0x0C1034 (B30:5034, len=14): The number you
+0x0C1043 (B30:5043, len=17): have dialed is no
+0x0C1056 (B30:5056, len=18): longer in service.
+0x0C1070 (B30:5070, len=13): Here's a tip!
+0x0C107E (B30:507E, len=16): Knock on objects
+0x0C1090 (B30:5090, len=18): in town to collect
+0x0C10A3 (B30:50A3, len=8): valuable
+0x0C10AD (B30:50AD, len=12): information.
+0x0C10C1 (B30:50C1, len=15): The location of
+0x0C10D2 (B30:50D2, len=18): coins can be found
+0x0C10E5 (B30:50E5, len=13): at City Hall.
+0x0C10FA (B30:50FA, len=18): Magical Tetris Tip
+0x0C110F (B30:510F, len=7): Line up
+0x0C1117 (B30:5117, len=10): the pieces
+0x0C1123 (B30:5123, len=11): so that two
+0x0C112F (B30:512F, len=14): vertical lines
+0x0C113F (B30:513F, len=14): are left open.
+0x0C1155 (B30:5155, len=14): Clear multiple
+0x0C1164 (B30:5164, len=15): lines one right
+0x0C1175 (B30:5175, len=17): after the other!
+
+0x0C118C (B30:518C, len=18): Magical Tetris Tip
+0x0C119F (B30:519F, len=14): Clear multiple
+0x0C11AF (B30:51AF, len=15): lines one right
+0x0C11BF (B30:51BF, len=15): after the other
+0x0C11D0 (B30:51D0, len=10): to achieve
+0x0C11DB (B30:51DB, len=14): a high score!
+
+0x0C11EF (B30:51EF, len=17): The game will not
+0x0C1206 (B30:5206, len=14): until you turn
+0x0C1216 (B30:5216, len=16): your coins in at
+0x0C1227 (B30:5227, len=19): the rally station.
+
+0x0C1240 (B30:5240, len=12): Have you got
+0x0C124D (B30:524D, len=18): better at Tetris?
+
+0x0C1265 (B30:5265, len=16): Just between you
+0x0C1276 (B30:5276, len=15): and me, I heard
+0x0C1287 (B30:5287, len=16): that either Wolf
+0x0C1298 (B30:5298, len=13): or Weasel has
+0x0C12A7 (B30:52A7, len=6): coin #
+0x0C12B8 (B30:52B8, len=16): Word is...either
+0x0C12CA (B30:52CA, len=18): Horace Horsecollar
+0x0C12DD (B30:52DD, len=17): or Clarabelle Cow
+0x0C12F0 (B30:52F0, len=10): has coin #
+0x0C1305 (B30:5305, len=17): Word is...someone
+0x0C1317 (B30:5317, len=14): dropped coin #
+0x0C132A (B30:532A, len=14): into a manhole
+0x0C1339 (B30:5339, len=11): somewhere.
+
+0x0C134A (B30:534A, len=16): Here are some of
+0x0C135B (B30:535B, len=9): the color
+0x0C1366 (B30:5366, len=16): combinations you
+0x0C1377 (B30:5377, len=11): need to win
+0x0C1384 (B30:5384, len=16): Signal Tetris at
+0x0C1395 (B30:5395, len=14): Hidden Island.
+0x0C13AF (B30:53AF, len=16): Word is...a coin
+0x0C13C0 (B30:53C0, len=12): called "Free
+0x0C13CE (B30:53CE, len=17): Coin" can be used
+0x0C13E0 (B30:53E0, len=15): in place of any
+0x0C13F1 (B30:53F1, len=15): numbered coin.
+
+0x0C1406 (B30:5406, len=10): Hi! It's a
+0x0C1411 (B30:5411, len=14): beautiful day,
+0x0C1421 (B30:5421, len=10): isn't it?
+
+0x0C1431 (B30:5431, len=13): Hello there!
+
+0x0C1444 (B30:5444, len=17): I heard that this
+0x0C1456 (B30:5456, len=13): year's winner
+0x0C1465 (B30:5465, len=16): would be awarded
+0x0C1476 (B30:5476, len=15): the Mayor for a
+0x0C1487 (B30:5487, len=14): Day position.
+
+0x0C14AB (B30:54AB, len=16): You should hurry
+0x0C14C0 (B30:54C0, len=15): the others will
+0x0C14D0 (B30:54D0, len=10): beat you!
+
+0x0C14E0 (B30:54E0, len=16): Hello! Would you
+0x0C14F1 (B30:54F1, len=15): like to try our
+0x0C1502 (B30:5502, len=14): special Target
+0x0C1511 (B30:5511, len=12): Tetris game?
+0x0C1526 (B30:5526, len=15): Good! Then here
+0x0C1536 (B30:5536, len=14): are the rules.
+0x0C1546 (B30:5546, len=15): The game is won
+0x0C1557 (B30:5557, len=18): when you clear all
+0x0C156A (B30:556A, len=17): of the fire marks
+0x0C157D (B30:557D, len=14): on the screen.
+0x0C158C (B30:558C, len=17): Now let's begin!
+
+0x0C15A4 (B30:55A4, len=12): False alarm!
+0x0C15B1 (B30:55B1, len=15): Maybe later...
+
+0x0C15C6 (B30:55C6, len=16): You put out that
+0x0C15D7 (B30:55D7, len=16): fire like a pro!
+0x0C15E9 (B30:55E9, len=18): Here's your coin!
+
+0x0C1601 (B30:5601, len=16): Sorry, you lost!
+0x0C1612 (B30:5612, len=12): Work hard to
+0x0C1620 (B30:5620, len=12): improve your
+0x0C162D (B30:562D, len=17): skills and please
+0x0C1640 (B30:5640, len=10): try again!
+0x0C1652 (B30:5652, len=17): Would you like to
+0x0C1664 (B30:5664, len=17): play our original
+0x0C1677 (B30:5677, len=15): Towering Tetris
+0x0C1687 (B30:5687, len=5): game?
+0x0C1693 (B30:5693, len=15): All right! Here
+0x0C16A3 (B30:56A3, len=14): are the rules.
+0x0C16B3 (B30:56B3, len=17): Clear lines until
+0x0C16C5 (B30:56C5, len=13): you clear the
+0x0C16D4 (B30:56D4, len=18): keyhole mark. Then
+0x0C16E7 (B30:56E7, len=16): the game is won.
+0x0C16F9 (B30:56F9, len=17): Now let's start!
+
+0x0C1711 (B30:5711, len=19): No? OK, I guess...
+
+0x0C172A (B30:572A, len=13): You're great!
+0x0C1739 (B30:5739, len=5): I bet
+0x0C173F (B30:573F, len=14): I know who the
+0x0C174F (B30:574F, len=14): winner of this
+0x0C175E (B30:575E, len=16): year's Mayor for
+0x0C1770 (B30:5770, len=18): a Day Contest will
+0x0C178E (B30:578E, len=15): And here's your
+0x0C179E (B30:579E, len=6): coin!
+
+0x0C17AA (B30:57AA, len=16): Sorry, you lost!
+0x0C17BB (B30:57BB, len=12): Work hard to
+0x0C17C9 (B30:57C9, len=12): improve your
+0x0C17D6 (B30:57D6, len=17): skills and please
+0x0C17E9 (B30:57E9, len=10): try again!
+0x0C17FB (B30:57FB, len=13): You must love
+0x0C1809 (B30:5809, len=16): studying to come
+0x0C181B (B30:581B, len=12): to school on
+0x0C1828 (B30:5828, len=10): a holiday.
+0x0C1834 (B30:5834, len=16): Challenge Tetris
+0x0C1845 (B30:5845, len=9): should be
+0x0C1850 (B30:5850, len=17): just the game for
+0x0C1862 (B30:5862, len=13): a hard worker
+0x0C1871 (B30:5871, len=9): like you.
+0x0C187C (B30:587C, len=15): Pass this exam,
+0x0C188C (B30:588C, len=17): and I'll give you
+0x0C189F (B30:589F, len=17): a coin. Would you
+0x0C18B1 (B30:58B1, len=12): like to try?
+0x0C18C6 (B30:58C6, len=14): OK here's your
+0x0C18D5 (B30:58D5, len=16): challenge: score
+0x0C18EA (B30:58EA, len=9):  pts. and
+0x0C18F4 (B30:58F4, len=6): clear 
+0x0C18FD (B30:58FD, len=9):  lines or
+0x0C1908 (B30:5908, len=16): more within the 
+0x0C1919 (B30:5919, len=11): time limit!
+0x0C1926 (B30:5926, len=12): Let's start!
+0x0C193B (B30:593B, len=17): So I guess you're
+0x0C194D (B30:594D, len=15): not such a hard
+0x0C195E (B30:595E, len=18): worker after all!
+
+0x0C1976 (B30:5976, len=16): Congratulations!
+0x0C1987 (B30:5987, len=17): You've passed the
+0x0C199A (B30:599A, len=5): exam!
+0x0C19A0 (B30:59A0, len=18): Here's your coin!
+
+0x0C19B8 (B30:59B8, len=16): Sorry, you lost!
+0x0C19C9 (B30:59C9, len=12): Work hard to
+0x0C19D7 (B30:59D7, len=12): improve your
+0x0C19E4 (B30:59E4, len=17): skills and please
+0x0C19F7 (B30:59F7, len=11): try again!
+
+0x0C1A07 (B30:5A07, len=17): Clear lines until
+0x0C1A19 (B30:5A19, len=13): you clear the
+0x0C1A28 (B30:5A28, len=13): keyhole mark.
+0x0C1A36 (B30:5A36, len=11): Understand?
+0x0C1A43 (B30:5A43, len=13): OK let's go!
+
+0x0C1A55 (B30:5A55, len=16): OK! I've got all
+0x0C1A66 (B30:5A66, len=16): the coins! Let's
+0x0C1A78 (B30:5A78, len=15): go to the rally
+0x0C1A88 (B30:5A88, len=9): station!
+
+0x0C1A96 (B30:5A96, len=13): Golly! That's
+0x0C1AA4 (B30:5AA4, len=17): every coin! Guess
+0x0C1AB7 (B30:5AB7, len=17): I'll head on over
+0x0C1AC9 (B30:5AC9, len=12): to the rally
+0x0C1AD7 (B30:5AD7, len=13): station now!
+
+0x0C1AEA (B30:5AEA, len=16): Oh no! You lost!
+0x0C1AFB (B30:5AFB, len=14): Keep trying to
+0x0C1B0B (B30:5B0B, len=12): improve your
+0x0C1B18 (B30:5B18, len=16): Tetris skill and
+0x0C1B2A (B30:5B2A, len=18): please try again!
+
+0x0C1B42 (B30:5B42, len=16): Sorry, you lost!
+0x0C1B53 (B30:5B53, len=12): Work hard to
+0x0C1B61 (B30:5B61, len=12): improve your
+0x0C1B6E (B30:5B6E, len=17): skills and please
+0x0C1B81 (B30:5B81, len=10): try again!
+0x0C1B93 (B30:5B93, len=16): Congratulations!
+0x0C1BA4 (B30:5BA4, len=11): You've won!
+0x0C1BB1 (B30:5BB1, len=19): The coin is yours.
+
+0x0C1BCA (B30:5BCA, len=16): Sorry, you lost!
+0x0C1BDB (B30:5BDB, len=12): Work hard to
+0x0C1BE9 (B30:5BE9, len=12): improve your
+0x0C1BF6 (B30:5BF6, len=17): skills and please
+0x0C1C09 (B30:5C09, len=10): try again!
+0x0C1C1F (B30:5C1F, len=10): has coin #
+0x0C1C34 (B30:5C34, len=16): Look! The first 
+0x0C1C45 (B30:5C45, len=14): contestant has
+0x0C1C55 (B30:5C55, len=10): returned!
+
+0x0C1C6A (B30:5C6A, len=11): has entered
+0x0C1C77 (B30:5C77, len=19): the station first!
+0x0C1C93 (B30:5C93, len=10): The Tetris
+0x0C1C9E (B30:5C9E, len=17): champion, the one
+0x0C1CDD (B30:5CDD, len=16): who won the most
+0x0C1CEE (B30:5CEE, len=16): Tetris games and
+0x0C1D00 (B30:5D00, len=15): collected coins
+0x0C1D10 (B30:5D10, len=11): faster than
+0x0C1D1D (B30:5D1D, len=17): anybody else, has
+0x0C1D2F (B30:5D2F, len=17): been determined!
+
+0x0C1D46 (B30:5D46, len=17): Attention please!
+0x0C1D58 (B30:5D58, len=17): The champion this
+0x0C1D6B (B30:5D6B, len=8): year is 
+0x0C1D7A (B30:5D7A, len=16): Congratulations!
+0x0C1D8C (B30:5D8C, len=16): The new champion
+0x0C1DA2 (B30:5DA2, len=16): Mayor for a Day!
+0x0C1DB3 (B30:5DB3, len=16): Congratulations!
+0x0C1DC5 (B30:5DC5, len=9): You win!
+
+0x0C1DD4 (B30:5DD4, len=5): Ready
+0x0C1DF5 (B30:5DF5, len=16): OK! I've got all
+0x0C1E06 (B30:5E06, len=16): the coins! Let's
+0x0C1E18 (B30:5E18, len=15): go to the rally
+0x0C1E28 (B30:5E28, len=8): station!
+0x0C1E34 (B30:5E34, len=13): Golly! That's
+0x0C1E42 (B30:5E42, len=17): every coin! Guess
+0x0C1E55 (B30:5E55, len=17): I'll head on over
+0x0C1E67 (B30:5E67, len=12): to the rally
+0x0C1E75 (B30:5E75, len=12): station now!
+0x0C1E87 (B30:5E87, len=15): There's a memo.
+0x0C1E9D (B30:5E9D, len=16): You win the game
+0x0C1EAE (B30:5EAE, len=14): when you clear
+0x0C1EBE (B30:5EBE, len=13): all the acorn
+0x0C1ECC (B30:5ECC, len=12): marks on the
+0x0C1EDA (B30:5EDA, len=13): screen. Let's
+0x0C1EE8 (B30:5EE8, len=13): get started!
+
+0x0C1EFB (B30:5EFB, len=14): Du hast leider
+0x0C1F0A (B30:5F0A, len=9): verloren!
+0x0C1F15 (B30:5F15, len=15): Trainiere deine
+0x0C1F25 (B30:5F25, len=16): Geschicklichkeit
+0x0C1F37 (B30:5F37, len=15): und versuche es
+0x0C1F47 (B30:5F47, len=13): noch einmal!

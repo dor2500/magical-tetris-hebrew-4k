@@ -1,0 +1,6 @@
+build/
+release/
+__pycache__/
+*.pyc
+rom/original.gbc
+rom/test_hebrew.gbc

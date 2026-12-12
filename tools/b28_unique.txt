@@ -1,0 +1,319 @@
+16 | This year I have
+ 6 | coin #
+ 4 | . If
+12 | you want it,
+11 | please come
+13 | challenge me.
+17 | Sincerely, Mickey
+18 | I am at the Tetris
+11 | Coin Rally.
+ 8 | . If you
+14 | want to win it
+15 | from me, I look
+16 | forward to your 
+10 | challenge.
+17 | Sincerely, Minnie
+ 9 | I welcome
+14 | all challenges
+11 | from Tetris
+ 8 | experts.
+17 | Sincerely, Donald
+16 | I've gone to the
+11 | Tetris Coin
+18 | Rally. This year I
+12 |  have coin #
+12 | Come find me
+ 6 | if you
+12 | want to play
+15 | my Tetris game.
+16 | Sincerely, Goofy
+18 | I am very proud of
+14 | my Tetris this
+12 | year. I have
+ 9 | . Please 
+17 | come challenge me
+15 | if you want the
+ 5 | coin.
+16 | Sincerely, Daisy
+ 6 | . Come
+15 | challenge me in
+13 | Tetris if you
+13 | think you can
+ 8 | beat me!
+15 | Sincerely, Pete
+15 | Hi there! We're
+14 | off having fun
+13 | in the woods!
+15 | If you want our
+15 | coin, come find
+ 9 | us there.
+14 | We have coin #
+17 | But remember only
+17 | one of us has the
+ 5 | coin!
+10 | Sincerely,
+11 | Chip & Dale
+13 | We're in town
+16 | waiting for your
+18 | challenge. We have
+16 | Can you win the 
+14 | Tetris game we
+ 8 | created?
+17 | We can't wait for
+15 | your challenge!
+13 | Huey, Duey or
+ 5 | Luey?
+12 | Can you find
+15 | which one of us
+13 | has the coin?
+16 | I am so proud of
+14 | my Tetris game
+10 | this year.
+16 | Please challenge
+16 | me if you see me
+ 8 | in town.
+14 | Clarabelle Cow
+15 | I have finished
+14 | my best Tetris
+14 | challenge yet!
+16 | I am looking for
+16 | players with the
+13 | confidence to
+14 | win my Tetris.
+18 | Horace Horsecollar
+10 | Event Info
+18 | Join our event and
+10 | get coin #
+18 | We look forward to
+11 | your entry.
+16 | Please wait here
+12 | for the bus.
+14 | Word is...Pete
+11 | plans to do
+14 | something evil
+14 | if he wins the
+15 | Mayor for a Day
+ 9 | election.
+17 | Word is...there's
+13 | a coin in the
+16 | manhole near the
+11 | trolley bus
+ 8 | station.
+12 | manhole near
+14 | Goofy's house.
+12 | woods' maze.
+13 | Pete's house.
+ 5 | bank.
+18 | You can check your
+16 | current ranking 
+ 2 | at
+18 | the Rally Station.
+17 | Word is...you can
+11 | find a coin
+13 | if you get on
+14 | a trolley bus.
+ 3 |  if
+16 | you win a Tetris
+17 | game in the park.
+16 | game at the fire
+17 | game in the bank.
+16 | Here are some of
+ 9 | the color
+16 | combinations you
+11 | need to win
+13 | Signal Tetris
+17 | at Hidden Island.
+ 3 | Hi 
+18 | How are you today?
+14 | I wonder who's
+17 | going to win this
+ 5 | year?
+14 | Hi ya' Minnie!
+17 | Would you like to
+12 | play Magical
+15 | Tetris with me?
+12 | My coins are
+ 9 | numbered:
+10 | Hi Mickey!
+18 | play Updown Tetris
+ 8 | with me?
+ 8 | Hi Pete!
+10 | Hey Goofy!
+16 | Let's see who is
+17 | better at Magical
+ 7 | Tetris!
+ 9 | Sir Pete!
+ 6 | I have
+14 | Do you want to
+13 | play Towering
+ 7 | Tetris?
+16 | Sir Pete! I have
+17 | Are you ready for
+16 | the challenge of
+16 | Towering Tetris?
+10 | Hi Donald!
+17 | Clear lines until
+13 | you clear the
+13 | keyhole mark.
+15 | Understand? Now
+ 9 | let's get
+ 8 | started!
+15 | The game is won
+ 4 | when
+13 | the colors of
+18 | your bottom signal
+16 | match the colors
+14 | in the sample.
+12 | Let's start!
+16 | You win the game
+14 | when you clear
+13 | all the acorn
+12 | marks on the
+13 | screen. Let's
+12 | get started!
+13 | The rules are
+ 7 | simple.
+ 5 | Clear
+14 |  lines or more
+15 | within the time
+16 | limit! Let's go!
+14 | Ha! No one can
+ 7 | beat my
+16 | Towering Tetris!
+12 | Big Bad Wolf
+12 | is the best!
+16 | You're not going
+11 | to play me?
+17 | Fine be that way!
+14 | Not right now?
+15 | Very well then,
+ 8 | goodbye!
+15 | What!? Then why
+17 | have you come all
+ 8 | the way?
+14 | No? That's too
+15 | bad. My game is
+11 | really fun!
+ 4 | bad!
+ 3 | No!
+16 | All my hard work
+10 | is ruined!
+13 | Don't want to
+12 | play? OK try
+12 | again later!
+10 | Great job!
+ 9 | But I bet
+ 9 | you can't
+14 | beat me again!
+ 9 | Good job!
+16 | But I won't lose
+10 | next time!
+16 | Oh no... I won't
+15 | lose next time!
+17 | Gosh you're good!
+16 | I need practice.
+12 | Noo! I can't
+ 6 | lose!!
+17 | Fine! I guess you
+14 | win! Here take
+10 | your coin!
+11 | How did you
+10 | defeat me?
+17 | Please don't tell
+17 | Sir Pete that you
+ 8 | beat me.
+15 | No! How did you
+14 | finish? You'll
+13 | pay for this!
+11 | Oh you win!
+17 | You're very good!
+16 | Wow you're good!
+17 | Here's your coin!
+18 | You won! I thought
+17 | no one would ever
+14 | beat my Tetris
+17 | design! Well, you
+17 | earned this coin.
+12 | Here you go.
+14 | You win! And I
+13 | thought I had
+15 | the best design
+16 | of all. Oh well,
+12 | here you go.
+16 | Good job! Here's
+15 | You are a great
+14 | player! Here's
+13 | Sir Pete, you
+11 | impress me!
+ 6 | You're
+18 | the Tetris master!
+12 | Nicely done,
+11 | Incredible!
+18 | Great game! Better
+15 | luck next time.
+17 | I look forward to
+ 9 | your next
+10 | challenge!
+16 | See? I've gotten
+ 7 | better!
+10 | Let's play
+14 | together again
+ 5 | soon!
+14 | Oh boy! I win!
+ 9 | Now I get
+13 | Golly! I win!
+14 | Ha! I win! Now
+11 | the coin is
+ 5 | mine!
+14 | Do you dare to
+12 | challenge me
+ 6 | again?
+16 | Ha ha! Not quite
+12 | good enough!
+10 | Try again!
+17 | No one can defeat
+16 | the genius of my
+14 | Tetris design!
+17 | Good game. Better
+16 | Let's play again
+12 | Isn't Signal
+13 | Tetris great?
+14 | So what do you
+13 | think? Pretty
+16 | tough, isn't it?
+10 | try again?
+18 | Sorry! Better luck
+16 | Good try! I know
+15 | you'll win next
+ 5 | time.
+17 | Come on Sir Pete!
+17 | You can do better
+10 | than that!
+13 | What's wrong?
+15 | Are you sick or
+10 | something?
+14 | Looks like you
+16 | win. Too bad for
+17 | you, Big Bad Wolf
+13 | has the coin!
+17 | I can't believe I
+17 | lost! Too bad for
+18 | you Weasel has the
+18 | coins!! Ha ha ha!!
+18 | Great job! But I'm
+14 | afraid I don't
+14 | have the coin!
+13 | Hey! You won!
+13 | What? A coin?
+13 | Sorry but you
+13 | need to check
+10 | with Dale.
+14 | You win! What?
+16 | You want a coin?
+18 | Sorry but you need
+16 | to talk to Chip.
+16 | Impressive! Good
+17 | job! But the coin
+14 | is actually in
+12 | Clarabelle's
+13 | hands! Sorry!

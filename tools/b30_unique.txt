@@ -1,0 +1,384 @@
+17 | Good job! But I'm
+13 | afraid Horace
+15 | Horsecollar has
+16 | the coin! Sorry!
+17 | Hmm... which coin
+14 | should I take?
+13 | Which coin do
+ 9 | you want?
+10 | You've got
+ 6 | coin #
+ 8 | You lost
+17 | Oops, you have no
+ 6 | coins.
+12 | I can't play
+14 | with you until
+16 | you have a coin!
+15 | Oh, you have no
+15 | coins with you.
+13 | with you yet!
+14 | You don't have
+10 | any coins.
+13 | That means we
+15 | can't play yet!
+15 | Sorry, we can't
+14 | play until you
+12 | have a coin.
+17 | Do not disturb me
+17 | unless you have a
+ 5 | coin!
+ 9 | Hi there!
+18 | Beautiful weather,
+ 9 | isn't it?
+16 | It's a marvelous
+ 4 | day!
+14 | How many coins
+11 | do you have
+ 7 | so far?
+14 | We meet again!
+17 | Ha! I'm the best!
+17 | I'm going to win!
+18 | Oops! I don't need
+10 | this coin!
+14 | Oh no! I don't
+15 | need this coin!
+12 | I don't need
+17 | I don't need this
+17 | Hey! I don't want
+10 | Welcome to
+14 | Tetris Square!
+17 | Would you like to
+14 | play Challenge
+14 | Tetris? If you
+13 | win, you will
+11 | get a coin!
+14 | Give it a try?
+ 6 | YES NO
+13 | The rules are
+ 7 | simple!
+ 5 | Score
+ 7 |  points
+14 | or more within
+15 | the time limit.
+17 | The time limit is
+ 7 | . Score
+16 | within the time 
+16 | limit. Let's go!
+12 | Magnificent!
+11 | You've won!
+17 | Keep up the great
+16 | work and improve
+18 | your Tetris skill.
+17 | Here's your coin.
+16 | Sorry, you lost!
+15 | Keep trying and
+18 | please play again!
+14 | Everybody, try
+10 | your best!
+13 | Thank you for
+14 | using our bus.
+14 | If you win our
+14 | special Signal
+18 | Tetris game, we'll
+16 | give you a coin!
+ 4 | try?
+15 | OK here are the
+ 6 | rules.
+11 | Turn all of
+11 | the signals
+16 | on the bottom of
+16 | the screen blue.
+12 | Let's start!
+18 | Oh that's too bad.
+16 | Maybe next time.
+16 | Congratulations!
+10 | Great job,
+13 | Here's a coin
+ 8 | for you!
+17 | The Power Station
+16 | is closed today.
+17 | Feel free to play
+12 | our original
+18 | Target Tetris game
+12 | if you like.
+17 | simple! Clear all
+18 | of the electricity
+15 | marks scattered
+13 | on the field.
+16 | Now let's start!
+13 | Come back any
+ 5 | time.
+12 | I'll have to
+14 | design an even
+16 | tougher one next
+ 5 | year!
+14 | We're off on a
+15 | Tetris holiday.
+14 | Would you like
+10 | to try our
+14 | Signal Tetris?
+16 | If you clear it,
+16 | we'll give you a
+ 5 | coin.
+11 | Interested?
+15 | The game is won
+ 4 | when
+18 | the colors of your
+13 | bottom signal
+16 | match the colors
+14 | in the sample.
+13 | The sample is
+18 | below your signal.
+10 | Not ready?
+10 | Too bad...
+18 | You've cleared it!
+15 | You have earned
+10 | this coin.
+14 | Welcome to the
+14 | Hidden Island!
+15 | Did you get all
+13 | the hints you
+15 | need to win the
+13 | Signal Tetris
+12 | game on this
+ 7 | island?
+17 | Good! Here're the
+ 6 | rules!
+ 8 | when you
+16 | of the signal to
+16 | the hints you've
+ 9 | gathered.
+16 | Now let's begin!
+16 | Sorry, come back
+17 | when you know all
+13 | of the hints!
+16 | Well, all right!
+11 | I got every
+15 | coin!! Now it's
+16 | off to the rally
+ 8 | station!
+18 | Yeah! I have every
+16 | coin! Now to get
+12 | to the rally
+ 9 | station!!
+17 | I win! I have all
+15 | the coins!! Now
+14 | to head to the
+14 | rally station!
+17 | Word is...you can
+10 | get coin #
+ 3 |  if
+16 | you win a Tetris
+16 | game at the post
+ 7 | office.
+17 | game at the power
+ 8 | station.
+11 | game at the
+ 7 | school.
+16 | Here are some of
+ 9 | the color
+16 | combinations you
+11 | need to win
+17 | at Hidden Island.
+ 9 | You can't
+16 | challenge anyone
+15 | to Tetris until
+16 | you have a coin.
+13 | If you lose a
+13 | coin, go back
+15 | where you found
+15 | it and win that
+18 | Tetris game again.
+18 | "Knock" on various
+18 | objects for clues!
+16 | It's a beautiful
+10 | day today!
+13 | I'm so happy!
+18 | Make sure to visit
+17 | everyone's house.
+17 | You may find some
+12 | hints there.
+16 | Remember you can
+12 | knock on the
+13 | manholes too.
+15 | Fulfill certain
+16 | conditions and a
+13 | hidden player
+17 | character becomes
+10 | available.
+17 | Something special
+14 | happens if you
+ 9 | win Quest
+12 | Mode several
+ 6 | times.
+14 | The number you
+17 | have dialed is no
+18 | longer in service.
+13 | Here's a tip!
+16 | Knock on objects
+18 | in town to collect
+ 8 | valuable
+12 | information.
+15 | The location of
+18 | coins can be found
+13 | at City Hall.
+18 | Magical Tetris Tip
+ 7 | Line up
+10 | the pieces
+11 | so that two
+14 | vertical lines
+14 | are left open.
+14 | Clear multiple
+15 | lines one right
+16 | after the other!
+15 | after the other
+10 | to achieve
+13 | a high score!
+17 | The game will not
+ 3 | end
+14 | until you turn
+16 | your coins in at
+18 | the rally station.
+12 | Have you got
+17 | better at Tetris?
+16 | Just between you
+15 | and me, I heard
+16 | that either Wolf
+13 | or Weasel has
+16 | Word is...either
+18 | Horace Horsecollar
+17 | or Clarabelle Cow
+10 | has coin #
+17 | Word is...someone
+14 | dropped coin #
+14 | into a manhole
+10 | somewhere.
+16 | Signal Tetris at
+14 | Hidden Island.
+16 | Word is...a coin
+12 | called "Free
+17 | Coin" can be used
+15 | in place of any
+14 | numbered coin.
+10 | Hi! It's a
+14 | beautiful day,
+12 | Hello there!
+17 | I heard that this
+13 | year's winner
+16 | would be awarded
+15 | the Mayor for a
+13 | Day position.
+16 | You should hurry
+ 2 | or
+15 | the others will
+ 9 | beat you!
+16 | Hello! Would you
+15 | like to try our
+14 | special Target
+12 | Tetris game?
+15 | Good! Then here
+14 | are the rules.
+18 | when you clear all
+17 | of the fire marks
+14 | on the screen.
+12 | False alarm!
+14 | Maybe later...
+16 | You put out that
+16 | fire like a pro!
+17 | Here's your coin!
+12 | Work hard to
+12 | improve your
+17 | skills and please
+10 | try again!
+17 | play our original
+15 | Towering Tetris
+ 5 | game?
+15 | All right! Here
+17 | Clear lines until
+13 | you clear the
+18 | keyhole mark. Then
+16 | the game is won.
+18 | No? OK, I guess...
+13 | You're great!
+ 5 | I bet
+14 | I know who the
+14 | winner of this
+16 | year's Mayor for
+18 | a Day Contest will
+ 5 | be...
+15 | And here's your
+13 | You must love
+16 | studying to come
+12 | to school on
+10 | a holiday.
+16 | Challenge Tetris
+ 9 | should be
+17 | just the game for
+13 | a hard worker
+ 9 | like you.
+15 | Pass this exam,
+17 | and I'll give you
+17 | a coin. Would you
+12 | like to try?
+14 | OK here's your
+16 | challenge: score
+ 9 |  pts. and
+ 6 | clear 
+ 9 |  lines or
+16 | more within the 
+11 | time limit!
+17 | So I guess you're
+15 | not such a hard
+17 | worker after all!
+17 | You've passed the
+ 5 | exam!
+13 | keyhole mark.
+11 | Understand?
+12 | OK let's go!
+16 | OK! I've got all
+16 | the coins! Let's
+15 | go to the rally
+13 | Golly! That's
+17 | every coin! Guess
+17 | I'll head on over
+12 | station now!
+16 | Oh no! You lost!
+14 | Keep trying to
+16 | Tetris skill and
+17 | please try again!
+18 | The coin is yours.
+16 | Look! The first 
+14 | contestant has
+ 9 | returned!
+11 | has entered
+18 | the station first!
+10 | The Tetris
+17 | champion, the one
+16 | who won the most
+16 | Tetris games and
+15 | collected coins
+11 | faster than
+17 | anybody else, has
+16 | been determined!
+17 | Attention please!
+17 | The champion this
+ 8 | year is 
+16 | The new champion
+16 | Mayor for a Day!
+ 8 | You win!
+ 5 | Ready
+ 3 | Set
+ 3 | Go!
+15 | There's a memo.
+16 | You win the game
+14 | when you clear
+13 | all the acorn
+12 | marks on the
+13 | screen. Let's
+12 | get started!
+14 | Du hast leider
+ 9 | verloren!
+15 | Trainiere deine
+16 | Geschicklichkeit
+15 | und versuche es
+12 | noch einmal!
