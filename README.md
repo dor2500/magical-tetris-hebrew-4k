@@ -58,3 +58,7 @@
 היכנסו ללשונית **[Releases](../../releases)** והורידו את:
 1. **`Magical Tetris Challenge 4K Hebrew.exe`** — להפעלה ישירה ב-Windows 10/11 (64-bit).
 2. **`Magical Tetris Challenge (Hebrew).gbc`** — קובץ ה-ROM המתורגם לעברית (למי שרוצה להריץ גם באמולטור חיצוני או על קונסולה ניידת).
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
